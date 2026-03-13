@@ -1,0 +1,74 @@
+{
+  "Lore_of_Nehekhara": {
+    "lore_attribute": {
+      "lore_attribute_nome": "The Restless Dead",
+      "lore_attribute_description": "Each time a Wizard successfully casts an augment spell from the Lore of Nehekhara at a friendly, Nehekharan Undead unit, the target(s) of the spell immediately recovers D3+1 Wounds' worth of models, as described in Resurrecting Fallen Warriors. Units with the Animated Construct rule can only ever recover a single lost Wound in this way per Magic phase.",
+      "relative_to": "Lore of Nehekhara"
+    },
+    "spells": [
+      {
+        "numero": 0,
+        "nome": "Khsar's Incantation of the Desert Wind",
+        "valore_lancio": "8+",
+        "descrizione": "Signature Spell. Augment spell targeting all unengaged friendly Nehekharan Undead units within 12\". The targets can immediately make a normal move as if it were the Remaining Moves sub-phase. Can instead target all unengaged friendly Nehekharan Undead units within 24\" (cast on 16+). No unit can be moved by this spell more than once per turn.",
+        "tipo": "potenziamento",
+        "rimane_in_gioco": false,
+        "fino_al_prossimo_turno": false
+      },
+      {
+        "numero": 1,
+        "nome": "Djaf's Incantation of Cursed Blades",
+        "valore_lancio": "7+",
+        "descrizione": "Augment spell with a range of 12\". The target unit's close combat Attacks gain the Killing Blow ability until the start of your next Magic phase. If the target unit's Attacks already have the Killing Blow or Heroic Killing Blow ability, these will take effect on any To Wound rolls of 5 or 6 whilst this spell is in play. Can extend to 24\" (cast on 10+).",
+        "tipo": "potenziamento",
+        "rimane_in_gioco": false,
+        "fino_al_prossimo_turno": true
+      },
+      {
+        "numero": 2,
+        "nome": "Neru's Incantation of Protection",
+        "valore_lancio": "9+",
+        "descrizione": "Augment spell with a range of 12\". The target unit gains a 5+ ward save until the start of the caster's next Magic phase. Can instead target all friendly Nehekharan Undead units within 12\" (cast on 18+).",
+        "tipo": "potenziamento",
+        "rimane_in_gioco": false,
+        "fino_al_prossimo_turno": true
+      },
+      {
+        "numero": 3,
+        "nome": "Ptra's Incantation of Righteous Smiting",
+        "valore_lancio": "9+",
+        "descrizione": "Augment spell with a range of 12\". The target's Attacks are increased by 1 until the start of the caster's next Magic phase (including the Attacks of mounts and models crewing war machines, chariots, monsters etc.). In addition, if the target unit is armed with a bow or great bow, it gains the Multiple Shot (2) special rule. Can target all friendly Nehekharan Undead units within 24\" (cast on 18+).",
+        "tipo": "potenziamento",
+        "rimane_in_gioco": false,
+        "fino_al_prossimo_turno": true
+      },
+      {
+        "numero": 4,
+        "nome": "Usirian's Incantation of Vengeance",
+        "valore_lancio": "10+",
+        "descrizione": "Hex spell with a range of 18\". The target unit suffers -D3 to its Movement (to a minimum of 1) and treats all terrain (even open ground) as Dangerous Terrain, testing every time it moves (including when charging, fleeing, pursuing, moving compulsorily, etc.) until the start of the caster's next Magic phase. Can extend to 36\" (cast on 13+).",
+        "tipo": "maledizione",
+        "rimane_in_gioco": false,
+        "fino_al_prossimo_turno": true
+      },
+      {
+        "numero": 5,
+        "nome": "Usekhp's Incantation of Desiccation",
+        "valore_lancio": "11+",
+        "descrizione": "Hex spell with a range of 24\". The target unit has -1 Strength and -1 Toughness (to a minimum of 1) until the start of the caster's next Magic phase. Can instead reduce Strength and Toughness by D3 each (cast on 22+).",
+        "tipo": "maledizione",
+        "rimane_in_gioco": false,
+        "fino_al_prossimo_turno": true
+      },
+      {
+        "numero": 6,
+        "nome": "Sakhmet's Incantation of the Skullstorm",
+        "valore_lancio": "15+",
+        "descrizione": "Remains in play. Magical vortex using the small round template. Player nominates direction. Template moves artillery dice × caster's Wizard level inches. Misfire: centre on caster, scatter dice, template moves caster's Wizard level inches in that direction (if Hit!, template remains). Any model under or passed over suffers a single Strength 4 hit. In subsequent turns: moves randomly by artillery dice. Misfire: Skullstorm dissipates. Can use large round template (cast on 25+).",
+        "tipo": "vortice",
+        "rimane_in_gioco": true,
+        "fino_al_prossimo_turno": false
+      }
+    ]
+  }
+}

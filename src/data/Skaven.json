@@ -1,0 +1,137 @@
+{
+  "Spells_of_Ruin": {
+    "lore_attribute": {
+      "lore_attribute_nome": null,
+      "lore_attribute_description": null,
+      "relative_to": "Skaven Spells of Ruin"
+    },
+    "spells": [
+      {
+        "numero": 1,
+        "nome": "Skitterleap",
+        "valore_lancio": "5+",
+        "descrizione": "Can be used on any friendly infantry character within 12\", even if engaged in close combat (unless a Vermin Lord, as it is a monster). The model may immediately be placed anywhere on the battlefield, but must be placed at least 1\" away from enemy models.",
+        "tipo": "potenziamento",
+        "rimane_in_gioco": false,
+        "fino_al_prossimo_turno": false
+      },
+      {
+        "numero": 2,
+        "nome": "Warp Lightning",
+        "valore_lancio": "6+",
+        "descrizione": "Magic missile with a range of 24\". Causes D6 Strength 5 hits. If the number of hits rolled is 1, the caster suffers a Strength 5 hit instead of the target.",
+        "tipo": "proiettile magico",
+        "rimane_in_gioco": false,
+        "fino_al_prossimo_turno": false
+      },
+      {
+        "numero": 3,
+        "nome": "Howling Warpgale",
+        "valore_lancio": "7+",
+        "descrizione": "Global effect lasting until the start of the caster's next Magic phase. Flying creatures may not fly and must use their basic move. All missile weapons suffer a -1 additional penalty to To Hit rolls (in addition to any other penalties). Does not affect Skaven missile weapons.",
+        "tipo": "speciale",
+        "rimane_in_gioco": false,
+        "fino_al_prossimo_turno": true
+      },
+      {
+        "numero": 4,
+        "nome": "Death Frenzy",
+        "valore_lancio": "9+",
+        "descrizione": "Can be cast on any friendly unit within 18\", even if engaged in close combat. The unit goes into Death Frenzy, the same as Frenzy except it adds +2 Attacks (not +1). If the unit already has Frenzy, effects don't stack – total stays at +2 Attacks. The unit remains Death Frenzied until it loses in close combat. Units that are Death Frenzied suffer D6 automatic wounds (no armour saves) at the end of each friendly turn, distributed as per shooting.",
+        "tipo": "potenziamento",
+        "rimane_in_gioco": true,
+        "fino_al_prossimo_turno": false
+      },
+      {
+        "numero": 5,
+        "nome": "Scorch",
+        "valore_lancio": "10+",
+        "descrizione": "Direct damage spell. Place the small round template anywhere within 24\". Any model touched suffers a Strength 4 hit (all wounds count as Flaming Attacks). Any unit that suffers an unsaved wound must take a Panic test.",
+        "tipo": "danno diretto",
+        "rimane_in_gioco": false,
+        "fino_al_prossimo_turno": false
+      },
+      {
+        "numero": 6,
+        "nome": "Cracks Call",
+        "valore_lancio": "11+",
+        "descrizione": "Direct damage spell. A crack runs 4D6\" in a straight line in any direction in the caster's line of sight from the caster's feet. Any model in its path must make an Initiative test to leap out of the way. Models that fail are removed as casualties. War machines and chariots must roll 5+ or be destroyed. Buildings (or a single section for larger structures) collapse on a 5+; models inside must pass an Initiative test or be removed.",
+        "tipo": "danno diretto",
+        "rimane_in_gioco": false,
+        "fino_al_prossimo_turno": false
+      },
+      {
+        "numero": 7,
+        "nome": "The Dreaded Thirteenth Spell (Curse of the Horned Rat)",
+        "valore_lancio": "25+",
+        "descrizione": "Special spell. Can affect a single infantry unit within 24\" and line of sight of the caster. The spell turns 4D6 of the targeted unit's models into Clanrats. If the number rolled is larger than the number of models in the targeted unit, remove all enemy models and replace them with Clanrats with any normally allowed equipment or command. The casting player now controls this unit. No saves of any kind are allowed.",
+        "tipo": "speciale",
+        "rimane_in_gioco": false,
+        "fino_al_prossimo_turno": false
+      }
+    ]
+  },
+  "Spells_of_Plague": {
+    "lore_attribute": {
+      "lore_attribute_nome": null,
+      "lore_attribute_description": null,
+      "relative_to": "Skaven Spells of Plague"
+    },
+    "spells": [
+      {
+        "numero": 1,
+        "nome": "Pestilent Breath",
+        "valore_lancio": "5+",
+        "descrizione": "Direct damage spell. Place the flame template with the narrow end in base contact with the caster and the wide end anywhere in his arc of sight. Any models touched suffer a Strength 2 hit with no armour save allowed. May be cast while the Wizard is in close combat; in that case, instead of using the template one enemy unit in base contact takes D6 Strength 2 hits with no armour saves allowed.",
+        "tipo": "danno diretto",
+        "rimane_in_gioco": false,
+        "fino_al_prossimo_turno": false
+      },
+      {
+        "numero": 2,
+        "nome": "Bless with Filth",
+        "valore_lancio": "7+",
+        "descrizione": "Augment spell. A friendly unit within 12\" has Poisoned Attacks in close combat. May be cast on a friendly unit already engaged in close combat. Lasts until the end of the next player turn. If the unit already has Poisoned Attacks, warriors will cause an automatic wound on a To Hit roll of 5+ instead of the normal 6+.",
+        "tipo": "potenziamento",
+        "rimane_in_gioco": false,
+        "fino_al_prossimo_turno": false
+      },
+      {
+        "numero": 3,
+        "nome": "Wither",
+        "valore_lancio": "8+",
+        "descrizione": "Hex spell. Choose any single unit within 12\" (including a unit in close combat). The Toughness value of all models in the unit is permanently reduced by 1 for the rest of the game. Any creatures reduced to a Toughness of 0 are removed as casualties.",
+        "tipo": "maledizione",
+        "rimane_in_gioco": false,
+        "fino_al_prossimo_turno": false
+      },
+      {
+        "numero": 4,
+        "nome": "Vermintide",
+        "valore_lancio": "8+",
+        "descrizione": "Direct damage spell. Place the large round template in base contact with the caster to represent the summoned rats. Move the template in a straight line 4D6\" away from the caster (cannot cross impassable terrain or water features). All units touched suffer 3D6 Strength 2 hits. The caster is never hit. May be cast while the Sorcerer is in combat; in that case no template is used, and one enemy unit in base contact is chosen instead.",
+        "tipo": "danno diretto",
+        "rimane_in_gioco": false,
+        "fino_al_prossimo_turno": false
+      },
+      {
+        "numero": 5,
+        "nome": "Cloud of Corruption",
+        "valore_lancio": "11+",
+        "descrizione": "Direct damage spell. Roll a dice for every unit within 12\" of the caster (friend or foe, even if in close combat). Enemy units are affected on a roll of 2+, friendly units on 4+, and models from Clan Pestilens (friend or foe) on 5+. Each affected unit suffers D6 Strength 5 hits with no armour saves allowed. Roll separately for each unit.",
+        "tipo": "danno diretto",
+        "rimane_in_gioco": false,
+        "fino_al_prossimo_turno": false
+      },
+      {
+        "numero": 6,
+        "nome": "Plague",
+        "valore_lancio": "13+",
+        "descrizione": "Remains in play. Choose one enemy unit within 18\" of the caster (even if engaged in close combat). Each model must take a Toughness test; if failed, the model suffers a single wound with no armour save. After removing casualties, roll on the following table: 1=spell backfires (opponent ends or passes it on); 2-4=spell ends; 5-6=caster can end spell or pass it to another target within 12\". Units cannot be affected twice in the same Magic phase. If cast on an engaged unit, all units in the fight are affected.",
+        "tipo": "speciale",
+        "rimane_in_gioco": true,
+        "fino_al_prossimo_turno": false
+      }
+    ]
+  }
+}

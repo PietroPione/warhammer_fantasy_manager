@@ -1,0 +1,146 @@
+{
+  "Spells_of_da_Big_Waaagh": {
+    "lore_attribute": {
+      "lore_attribute_nome": "Power of da Waaagh!",
+      "lore_attribute_description": "If a Spell of da Big Waaagh! has a Strength value or grants a Strength bonus, that value or bonus is increased by +1 as long as there are more friendly units in combat than there are fleeing.",
+      "relative_to": "Spells of da Big Waaagh!"
+    },
+    "spells": [
+      {
+        "numero": 0,
+        "nome": "Gaze of Mork",
+        "valore_lancio": "7+",
+        "descrizione": "Signature Spell. Direct damage spell. Extend a straight line 4D6\" in length within the Shaman's forward arc and directly away from his base. Any model whose base falls under the line suffers a Strength 4 hit. Can extend to 8D6\" (cast on 10+).",
+        "tipo": "danno diretto",
+        "rimane_in_gioco": false,
+        "fino_al_prossimo_turno": false
+      },
+      {
+        "numero": 1,
+        "nome": "Brain Bursta",
+        "valore_lancio": "6+",
+        "descrizione": "Direct damage spell with a range of 18\" targeting a single enemy model (selected as if the Shaman had the Sniper special rule). The target suffers a Strength 5 hit. Can extend to 36\" (cast on 9+).",
+        "tipo": "danno diretto",
+        "rimane_in_gioco": false,
+        "fino_al_prossimo_turno": false
+      },
+      {
+        "numero": 2,
+        "nome": "Fists of Gork",
+        "valore_lancio": "8+",
+        "descrizione": "Remains in play. Augment spell. The Shaman that cast the spell has +3 Attacks, +3 Strength and a 6+ ward save as long as the spell remains in play.",
+        "tipo": "potenziamento",
+        "rimane_in_gioco": true,
+        "fino_al_prossimo_turno": false
+      },
+      {
+        "numero": 3,
+        "nome": "The Hand of Gork",
+        "valore_lancio": "9+",
+        "descrizione": "Augment spell with a range of 24\" targeting a single unengaged friendly unit. Remove a model from the front rank, place it anywhere within 3D6\" of its original position facing any direction, then reform the unit around it. Models cannot be placed in impassable terrain or within 1\" of any other unit. Can extend to 5D6\" (cast on 14+).",
+        "tipo": "potenziamento",
+        "rimane_in_gioco": false,
+        "fino_al_prossimo_turno": false
+      },
+      {
+        "numero": 4,
+        "nome": "'Eadbutt",
+        "valore_lancio": "9+",
+        "descrizione": "Direct damage spell with a range of 4D6\". One enemy Wizard within range suffers a Strength 4 hit that inflicts Multiple Wounds (D3), with no armour saves allowed. Can extend to 8D6\" (cast on 12+).",
+        "tipo": "danno diretto",
+        "rimane_in_gioco": false,
+        "fino_al_prossimo_turno": false
+      },
+      {
+        "numero": 5,
+        "nome": "'Ere We Go!",
+        "valore_lancio": "11+",
+        "descrizione": "Augment spell with a range of 2D6\". All Orc units (of any kind) in range, including the Shaman himself, may re-roll To Hit rolls in close combat until the start of the caster's next Magic phase.",
+        "tipo": "potenziamento",
+        "rimane_in_gioco": false,
+        "fino_al_prossimo_turno": true
+      },
+      {
+        "numero": 6,
+        "nome": "Foot of Gork",
+        "valore_lancio": "15+",
+        "descrizione": "Direct damage spell. Place the Foot of Gork template within 36\" of the Shaman – it then scatters D6\". All models hit suffer a Strength 6 hit with Multiple Wounds (D3). Boosted version (cast on 18+): after resolving, roll D6: 1=Gork stomps one of your own units instead; 2-3=Gork gets bored, spell ends; 4-6=Gork stomps another enemy unit (repeat table).",
+        "tipo": "danno diretto",
+        "rimane_in_gioco": false,
+        "fino_al_prossimo_turno": false
+      }
+    ]
+  },
+  "Spells_of_da_Little_Waaagh": {
+    "lore_attribute": {
+      "lore_attribute_nome": "Sneaky Stealin'",
+      "lore_attribute_description": "When a Spell of da Little Waaagh! is successfully cast, and after its effects have been resolved, roll a D6. On 1-4 nothing happens, but on a roll of 5-6 you may take one dispel dice from the opponent's dispel pool and add it to your power pool. If there are no dice left in the opponent's dispel pool, this lore attribute has no effect.",
+      "relative_to": "Spells of da Little Waaagh!"
+    },
+    "spells": [
+      {
+        "numero": 0,
+        "nome": "Sneaky Stabbin'",
+        "valore_lancio": "6+",
+        "descrizione": "Signature Spell. Augment spell with a range of 12\". The target unit's close combat attacks have the Armour Piercing special rule until the start of the caster's next Magic phase. In addition, members of the target unit can re-roll all failed To Hit and To Wound rolls when attacking in close combat against an enemy's flank or rear.",
+        "tipo": "potenziamento",
+        "rimane_in_gioco": false,
+        "fino_al_prossimo_turno": true
+      },
+      {
+        "numero": 1,
+        "nome": "Vindictive Glare",
+        "valore_lancio": "5+",
+        "descrizione": "Magic missile with a range of 24\" that causes 2D6 Strength 3 hits. Can boost to 3D6 Strength 3 hits (cast on 10+).",
+        "tipo": "proiettile magico",
+        "rimane_in_gioco": false,
+        "fino_al_prossimo_turno": false
+      },
+      {
+        "numero": 2,
+        "nome": "Gift of the Spider-god",
+        "valore_lancio": "8+",
+        "descrizione": "Augment spell with a range of 12\". The target unit's attacks have the Poisoned Attacks special rule until the start of the caster's next Magic phase. If the unit already has Poisoned Attacks, they instead wound the target automatically on a To Hit roll of 5 as well as 6.",
+        "tipo": "potenziamento",
+        "rimane_in_gioco": false,
+        "fino_al_prossimo_turno": true
+      },
+      {
+        "numero": 3,
+        "nome": "Itchy Nuisance",
+        "valore_lancio": "8+",
+        "descrizione": "Hex spell with a range of 24\". The target unit immediately reduces its Movement and Initiative by D6 (to a minimum of 1) until the start of the caster's next Magic phase. Units with Random Movement reduce the number of dice rolled by D3 (minimum 1D6), and their Initiative by D6.",
+        "tipo": "maledizione",
+        "rimane_in_gioco": false,
+        "fino_al_prossimo_turno": true
+      },
+      {
+        "numero": 4,
+        "nome": "Gork'll Fix It",
+        "valore_lancio": "8+",
+        "descrizione": "Hex spell with a range of 24\". The target unit must re-roll any of its To Hit, To Wound and armour save rolls of 6 (in shooting and close combat) until the start of the caster's next Magic phase.",
+        "tipo": "maledizione",
+        "rimane_in_gioco": false,
+        "fino_al_prossimo_turno": true
+      },
+      {
+        "numero": 5,
+        "nome": "Night Shroud",
+        "valore_lancio": "9+",
+        "descrizione": "Augment spell targeting the Shaman and any unit he is with. They count as being in soft cover until the beginning of the caster's next Magic phase. Any enemy model that charges into base contact with the Shaman or his unit while the spell is in effect must take a Dangerous Terrain test. Can instead target all friendly units within 12\" of the Shaman (cast on 15+).",
+        "tipo": "potenziamento",
+        "rimane_in_gioco": false,
+        "fino_al_prossimo_turno": true
+      },
+      {
+        "numero": 6,
+        "nome": "Curse of da Bad Moon",
+        "valore_lancio": "15+",
+        "descrizione": "Remains in play. Magical vortex using the small round template. Caster nominates direction. Template moves 4D6\" on the first turn. In subsequent turns: moves 3D6\" in a random direction. Any model under or passed over must pass a characteristic test (determined each Magic phase by rolling D6: 1-2=Strength, 3-4=Toughness, 5-6=Initiative) or take a wound (no armour saves). Can use large template (cast on 25+); caster chooses which characteristic is tested.",
+        "tipo": "vortice",
+        "rimane_in_gioco": true,
+        "fino_al_prossimo_turno": false
+      }
+    ]
+  }
+}

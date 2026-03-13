@@ -1,0 +1,83 @@
+{
+  "Lore_of_Dark_Magic": {
+    "lore_attribute": {
+      "lore_attribute_nome": "Spiteful Conjuration",
+      "lore_attribute_description": "When a Dark Elf Wizard successfully casts a hex, magic missile or direct damage spell from this lore and the spell is not dispelled, if the casting roll contains any double, the spell's target suffers 2D6 Strength 1 hits with the Armour Piercing special rule. If the casting roll contains any treble, the target suffers 3D6 Strength 1 hits with the Armour Piercing special rule. In either case, the hits are resolved after the spell has been resolved.",
+      "relative_to": "Lore of Dark Magic"
+    },
+    "spells": [
+      {
+        "numero": -1,
+        "nome": "Power of Darkness",
+        "valore_lancio": "8+",
+        "descrizione": "Signature Spell. Augment spell that targets the caster's unit. All models in the target unit have a +1 bonus to their Strength characteristic until the start of the caster's next Magic phase. Then add D3 power dice to your power pool. If three dice are generated, the caster suffers a Wound with no armour saves allowed.",
+        "tipo": "potenziamento",
+        "rimane_in_gioco": false,
+        "fino_al_prossimo_turno": true
+      },
+      {
+        "numero": 0,
+        "nome": "Doombolt",
+        "valore_lancio": "12+",
+        "descrizione": "Signature Spell. Magic missile with a range of 18\" that causes 2D6 Strength 5 hits. Can instead inflict 4D6 Strength 5 hits (cast on 24+).",
+        "tipo": "proiettile magico",
+        "rimane_in_gioco": false,
+        "fino_al_prossimo_turno": false
+      },
+      {
+        "numero": 1,
+        "nome": "Chillwind",
+        "valore_lancio": "5+",
+        "descrizione": "Magic missile with a range of 24\" that causes 2D6 Strength 2 hits. If the target suffers any unsaved Wounds, all models in the unit suffer a -1 penalty to their Ballistic Skill characteristic until the start of the caster's next Magic phase.",
+        "tipo": "proiettile magico",
+        "rimane_in_gioco": false,
+        "fino_al_prossimo_turno": true
+      },
+      {
+        "numero": 2,
+        "nome": "Word of Pain",
+        "valore_lancio": "9+",
+        "descrizione": "Hex spell with a range of 24\". All models in the target unit suffer -D3 to both their Weapon Skill and Ballistic Skill until the start of the caster's next Magic phase (roll once for both). Can instead also inflict the -D3 penalty to Strength and Initiative (to a minimum of 1) (cast on 12+).",
+        "tipo": "maledizione",
+        "rimane_in_gioco": false,
+        "fino_al_prossimo_turno": true
+      },
+      {
+        "numero": 3,
+        "nome": "Bladewind",
+        "valore_lancio": "9+",
+        "descrizione": "Direct damage spell with a range of 24\". Every model in the target unit must pass a Weapon Skill test or suffer a Strength 4 hit with the Armour Piercing special rule.",
+        "tipo": "danno diretto",
+        "rimane_in_gioco": false,
+        "fino_al_prossimo_turno": false
+      },
+      {
+        "numero": 4,
+        "nome": "Shroud of Despair",
+        "valore_lancio": "10+",
+        "descrizione": "Hex spell that targets all enemy units within 12\". Until the start of the caster's next Magic phase, the targets cannot benefit from the Hold Your Ground! or Inspiring Presence rules. Additionally, whenever any target unit fails a Leadership test of any kind, all target units (including the one that failed) suffer -1 to their Leadership (this effect is cumulative with itself).",
+        "tipo": "maledizione",
+        "rimane_in_gioco": false,
+        "fino_al_prossimo_turno": true
+      },
+      {
+        "numero": 5,
+        "nome": "Soul Stealer",
+        "valore_lancio": "11+",
+        "descrizione": "Direct damage spell. Place the small round template anywhere within 18\" of the Wizard – it then scatters D6\". All models hit suffer a Strength 2 hit with no armour saves allowed. Roll a D6 for each unsaved Wound inflicted; on a 4+ the caster immediately gains a single Wound (to a maximum of 10). Can extend the range to 36\" (cast on 14+).",
+        "tipo": "danno diretto",
+        "rimane_in_gioco": false,
+        "fino_al_prossimo_turno": false
+      },
+      {
+        "numero": 6,
+        "nome": "Arnzipal's Black Horror",
+        "valore_lancio": "15+",
+        "descrizione": "Remains in play. Magical vortex using the small round template. Player nominates direction. Template moves artillery dice × caster's Wizard level inches. Any model touched must pass a Strength test or be slain outright with no armour saves allowed (a model may take a single ward save if it has one). Misfire: centre on caster, scatter dice + D6, moves D6 inches in scatter direction. In subsequent turns: moves randomly by artillery dice. Misfire in subsequent turns: collapses and is removed. Can use large round template (cast on 25+).",
+        "tipo": "vortice",
+        "rimane_in_gioco": true,
+        "fino_al_prossimo_turno": false
+      }
+    ]
+  }
+}

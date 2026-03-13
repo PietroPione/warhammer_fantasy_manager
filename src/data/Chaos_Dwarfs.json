@@ -1,0 +1,74 @@
+{
+  "Lore_of_Hashut": {
+    "lore_attribute": {
+      "lore_attribute_nome": "Killing Fire",
+      "lore_attribute_description": "The flame of Hashut kindles best in living flesh and always hungers to destroy. If a magic missile or direct damage spell from the Lore of Hashut is targeted on one or more models with the Flammable special rule, the Wizard adds +D3 to their casting total.",
+      "relative_to": "Lore of Hashut"
+    },
+    "spells": [
+      {
+        "numero": 0,
+        "nome": "Breath of Hatred",
+        "valore_lancio": "6+",
+        "descrizione": "Remains in play. Augment spell with a range of 12\". The target unit becomes subject to Hatred while the spell is in effect. Can instead affect all friendly units within 12\" (cast on 15+).",
+        "tipo": "potenziamento",
+        "rimane_in_gioco": true,
+        "fino_al_prossimo_turno": false
+      },
+      {
+        "numero": 1,
+        "nome": "Burning Wrath",
+        "valore_lancio": "6+",
+        "descrizione": "Magic missile with a range of 8\". Inflicts D6 Strength 6 hits which count as Flaming Attacks. Can increase to 2D6 hits (cast on 12+).",
+        "tipo": "proiettile magico",
+        "rimane_in_gioco": false,
+        "fino_al_prossimo_turno": false
+      },
+      {
+        "numero": 2,
+        "nome": "Dark Subjugation",
+        "valore_lancio": "8+",
+        "descrizione": "Hex spell with a range of 24\". The target unit must pass a Leadership test at -3 or suffer a permanent reduction of -1 to their Leadership for the rest of the game (to a minimum of 2) each time it is the victim of this spell. Unbreakable units are immune to this spell.",
+        "tipo": "maledizione",
+        "rimane_in_gioco": false,
+        "fino_al_prossimo_turno": false
+      },
+      {
+        "numero": 3,
+        "nome": "Curse of Hashut",
+        "valore_lancio": "10+",
+        "descrizione": "Direct damage spell with a range of 18\". Targets a single enemy model (even a character in a unit). The target suffers a number of hits equal to 2D6 minus their Toughness score. Hits cause wounds on a 4+, with no armour saves allowed.",
+        "tipo": "danno diretto",
+        "rimane_in_gioco": false,
+        "fino_al_prossimo_turno": false
+      },
+      {
+        "numero": 4,
+        "nome": "Ash Storm",
+        "valore_lancio": "12+",
+        "descrizione": "Hex spell with a range of 24\". The target unit suffers -1 to hit in close combat and -2 to hit when shooting until the start of the caster's next Magic phase. The target may only use its basic move and may not charge, march or fly. The unit treats all terrain (except impassable terrain) as dangerous terrain. Wizards in the unit cannot cast magic spells except on themselves. Any unit under this effect is treated as being flammable.",
+        "tipo": "maledizione",
+        "rimane_in_gioco": false,
+        "fino_al_prossimo_turno": true
+      },
+      {
+        "numero": 5,
+        "nome": "Hell Hammer",
+        "valore_lancio": "13+",
+        "descrizione": "Direct damage spell. Extend a straight line 3D6\" within the caster's front arc and directly away from their base. Each model in the way (as for a bouncing cannonball) must take an Initiative test or suffer a Strength 6 hit causing Multiple Wounds (D3). Any unit suffering casualties must immediately take a Panic test. Can double the range (cast on 18+).",
+        "tipo": "danno diretto",
+        "rimane_in_gioco": false,
+        "fino_al_prossimo_turno": false
+      },
+      {
+        "numero": 6,
+        "nome": "Flames of Azgorh",
+        "valore_lancio": "18+",
+        "descrizione": "Direct damage spell. Place the small (3\") round template on any point within the caster's line of sight – it then scatters D6\" (stays on target on a Hit!). All models touched suffer a Strength 6 hit with Flaming Attacks and Multiple Wounds (D6). The model directly under the hole must pass a Toughness test at -2 or be slain outright with no saves allowed. Can use the larger (5\") round template (cast on 25+).",
+        "tipo": "danno diretto",
+        "rimane_in_gioco": false,
+        "fino_al_prossimo_turno": false
+      }
+    ]
+  }
+}

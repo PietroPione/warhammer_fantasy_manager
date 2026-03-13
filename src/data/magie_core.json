@@ -1,0 +1,522 @@
+{
+  "Fuoco": [
+    {
+      "numero": 0,
+      "nome": "Fireball",
+      "valore_lancio": "5+",
+      "descrizione": "Proiettile magico a 24\" che infligge D6 colpi a Forza 4. Può essere potenziato per aumentare dadi e gittata.",
+      "tipo": "proiettile magico",
+      "rimane_in_gioco": false,
+      "fino_al_prossimo_turno": false
+    },
+    {
+      "numero": 1,
+      "nome": "Cascading Fire-Cloak",
+      "valore_lancio": "5+",
+      "descrizione": "Incantesimo di potenziamento su se stesso; le unità nemiche in contatto subiscono 2D6 colpi a Forza 4. Rimane attivo finché mantenuto.",
+      "tipo": "potenziamento",
+      "rimane_in_gioco": true,
+      "fino_al_prossimo_turno": false
+    },
+    {
+      "numero": 2,
+      "nome": "Flaming Sword of Rhuin",
+      "valore_lancio": "8+",
+      "descrizione": "Un'unità ottiene +1 per ferire e attacchi magici e fiammeggianti fino alla prossima fase magica del lanciatore.",
+      "tipo": "potenziamento",
+      "rimane_in_gioco": false,
+      "fino_al_prossimo_turno": true
+    },
+    {
+      "numero": 3,
+      "nome": "The Burning Head",
+      "valore_lancio": "10+",
+      "descrizione": "Linea di danno diretto lunga 18\"; ogni modello attraversato subisce un colpo a Forza 4 e deve testare il Panico.",
+      "tipo": "danno diretto",
+      "rimane_in_gioco": false,
+      "fino_al_prossimo_turno": false
+    },
+    {
+      "numero": 4,
+      "nome": "Piercing Bolts of Burning",
+      "valore_lancio": "10+",
+      "descrizione": "Proiettile magico da 24\" che infligge D3 colpi a Forza 4 per ogni rango del bersaglio.",
+      "tipo": "proiettile magico",
+      "rimane_in_gioco": false,
+      "fino_al_prossimo_turno": false
+    },
+    {
+      "numero": 5,
+      "nome": "Fulminating Flame Cage",
+      "valore_lancio": "11+",
+      "descrizione": "Infligge D6 colpi a Forza 4. Se l’unità si muove prima della prossima fase magica subisce ulteriori D6 colpi.",
+      "tipo": "danno diretto",
+      "rimane_in_gioco": false,
+      "fino_al_prossimo_turno": false
+    },
+    {
+      "numero": 6,
+      "nome": "Flame Storm",
+      "valore_lancio": "13+",
+      "descrizione": "Vortice: piazza una sagoma piccola entro 30\"; i modelli sotto subiscono un colpo a Forza 4.",
+      "tipo": "vortice",
+      "rimane_in_gioco": false,
+      "fino_al_prossimo_turno": false
+    }
+  ],
+  "Bestie": [
+    {
+      "numero": 0,
+      "nome": "Wyssan's Wildform",
+      "valore_lancio": "10+",
+      "descrizione": "Unità bersaglio ottiene +1 Forza e +1 Resistenza fino alla prossima fase magica.",
+      "tipo": "potenziamento",
+      "rimane_in_gioco": false,
+      "fino_al_prossimo_turno": true
+    },
+    {
+      "numero": 1,
+      "nome": "The Flock of Doom",
+      "valore_lancio": "5+",
+      "descrizione": "Proiettile magico a 24\" che infligge 2D6 colpi a Forza 2.",
+      "tipo": "proiettile magico",
+      "rimane_in_gioco": false,
+      "fino_al_prossimo_turno": false
+    },
+    {
+      "numero": 2,
+      "nome": "Pann's Impenetrable Pelt",
+      "valore_lancio": "8+",
+      "descrizione": "Un personaggio ottiene +3 Resistenza fino alla prossima fase magica.",
+      "tipo": "potenziamento",
+      "rimane_in_gioco": false,
+      "fino_al_prossimo_turno": true
+    },
+    {
+      "numero": 3,
+      "nome": "The Amber Spear",
+      "valore_lancio": "9+",
+      "descrizione": "Proiettile magico a 24\" Forza 6, colpisce in linea e infligge Ferite Multiple (D3).",
+      "tipo": "proiettile magico",
+      "rimane_in_gioco": false,
+      "fino_al_prossimo_turno": false
+    },
+    {
+      "numero": 4,
+      "nome": "The Curse of Anraheir",
+      "valore_lancio": "10+",
+      "descrizione": "Unità nemica subisce -1 per colpire e considera terreno pericoloso fino alla prossima fase magica.",
+      "tipo": "maledizione",
+      "rimane_in_gioco": false,
+      "fino_al_prossimo_turno": true
+    },
+    {
+      "numero": 5,
+      "nome": "The Savage Beast of Horros",
+      "valore_lancio": "10+",
+      "descrizione": "Personaggio bersaglio ottiene +3 Attacchi e +3 Forza fino alla prossima fase magica.",
+      "tipo": "potenziamento",
+      "rimane_in_gioco": false,
+      "fino_al_prossimo_turno": true
+    },
+    {
+      "numero": 6,
+      "nome": "Transformation of Kadon",
+      "valore_lancio": "16+",
+      "descrizione": "Il mago si trasforma in una creatura mostruosa scelta. Rimane attivo finché mantenuto.",
+      "tipo": "potenziamento",
+      "rimane_in_gioco": true,
+      "fino_al_prossimo_turno": false
+    }
+  ],
+  "Metallo": [
+    {
+      "numero": 0,
+      "nome": "Searing Doom",
+      "valore_lancio": "10+",
+      "descrizione": "Proiettile magico 24\"; D6 colpi con Forza pari alla miglior armatura del bersaglio.",
+      "tipo": "proiettile magico",
+      "rimane_in_gioco": false,
+      "fino_al_prossimo_turno": false
+    },
+    {
+      "numero": 1,
+      "nome": "Plague of Rust",
+      "valore_lancio": "7+",
+      "descrizione": "Riduce permanentemente il tiro armatura di un'unità di 1.",
+      "tipo": "maledizione",
+      "rimane_in_gioco": false,
+      "fino_al_prossimo_turno": false
+    },
+    {
+      "numero": 2,
+      "nome": "Enchanted Blades of Aiban",
+      "valore_lancio": "9+",
+      "descrizione": "Unità ottiene +1 per colpire e attacchi con Armour Piercing fino alla prossima fase magica.",
+      "tipo": "potenziamento",
+      "rimane_in_gioco": false,
+      "fino_al_prossimo_turno": true
+    },
+    {
+      "numero": 3,
+      "nome": "Glittering Robe",
+      "valore_lancio": "9+",
+      "descrizione": "Unità ottiene Scaly Skin (5+) fino alla prossima fase magica.",
+      "tipo": "potenziamento",
+      "rimane_in_gioco": false,
+      "fino_al_prossimo_turno": true
+    },
+    {
+      "numero": 4,
+      "nome": "Gehenna's Golden Hounds",
+      "valore_lancio": "9+",
+      "descrizione": "Danno diretto a 12\"; infligge D6 colpi a un modello singolo.",
+      "tipo": "danno diretto",
+      "rimane_in_gioco": false,
+      "fino_al_prossimo_turno": false
+    },
+    {
+      "numero": 5,
+      "nome": "Transmutation of Lead",
+      "valore_lancio": "12+",
+      "descrizione": "Unità nemica subisce -1 per colpire, -1 armatura e -1 Leadership fino alla prossima fase magica.",
+      "tipo": "maledizione",
+      "rimane_in_gioco": false,
+      "fino_al_prossimo_turno": true
+    },
+    {
+      "numero": 6,
+      "nome": "Final Transmutation",
+      "valore_lancio": "15+",
+      "descrizione": "Ogni modello in unità bersaglio viene rimosso con 5+; unità vicine testano Stupidità.",
+      "tipo": "danno diretto",
+      "rimane_in_gioco": false,
+      "fino_al_prossimo_turno": false
+    }
+  ],
+  "Luce": [
+    {
+      "numero": 0,
+      "nome": "Shem's Burning Gaze",
+      "valore_lancio": "5+",
+      "descrizione": "Proiettile magico 24\" che infligge D6 colpi a Forza 4 con Attacchi Fiammeggianti.",
+      "tipo": "proiettile magico",
+      "rimane_in_gioco": false,
+      "fino_al_prossimo_turno": false
+    },
+    {
+      "numero": 1,
+      "nome": "Pha's Protection",
+      "valore_lancio": "6+",
+      "descrizione": "Unità nemiche subiscono -1 per colpire contro il bersaglio fino alla prossima fase magica.",
+      "tipo": "potenziamento",
+      "rimane_in_gioco": false,
+      "fino_al_prossimo_turno": true
+    },
+    {
+      "numero": 2,
+      "nome": "The Speed of Light",
+      "valore_lancio": "8+",
+      "descrizione": "Unità ottiene WS10 e Iniziativa 10 fino alla prossima fase magica.",
+      "tipo": "potenziamento",
+      "rimane_in_gioco": false,
+      "fino_al_prossimo_turno": true
+    },
+    {
+      "numero": 3,
+      "nome": "Light of Battle",
+      "valore_lancio": "9+",
+      "descrizione": "Unità diventa automaticamente Riorganizzata e supera test Leadership fino alla prossima fase magica.",
+      "tipo": "potenziamento",
+      "rimane_in_gioco": false,
+      "fino_al_prossimo_turno": true
+    },
+    {
+      "numero": 4,
+      "nome": "Net of Amyntok",
+      "valore_lancio": "10+",
+      "descrizione": "Unità deve superare test Forza ogni volta che compie azioni; fallendo subisce colpi.",
+      "tipo": "maledizione",
+      "rimane_in_gioco": false,
+      "fino_al_prossimo_turno": true
+    },
+    {
+      "numero": 5,
+      "nome": "Banishment",
+      "valore_lancio": "10+",
+      "descrizione": "Proiettile magico 24\" che infligge 2D6 colpi Forza 4 aumentata dal numero di maghi della Luce.",
+      "tipo": "proiettile magico",
+      "rimane_in_gioco": false,
+      "fino_al_prossimo_turno": false
+    },
+    {
+      "numero": 6,
+      "nome": "Birona's Timewarp",
+      "valore_lancio": "12+",
+      "descrizione": "Unità raddoppia Movimento e ottiene +1 Attacco e Always Strikes First fino alla prossima fase magica.",
+      "tipo": "potenziamento",
+      "rimane_in_gioco": false,
+      "fino_al_prossimo_turno": true
+    }
+  ],
+  "Vita": [
+    {
+      "numero": 0,
+      "nome": "Earth Blood",
+      "valore_lancio": "8+",
+      "descrizione": "Unità ottiene Rigenerazione (5+) fino alla prossima fase magica.",
+      "tipo": "potenziamento",
+      "rimane_in_gioco": false,
+      "fino_al_prossimo_turno": true
+    },
+    {
+      "numero": 1,
+      "nome": "Awakening of the Wood",
+      "valore_lancio": "6+",
+      "descrizione": "Danno diretto a 18\"; infligge D6 colpi Forza 4 (2D6 se nel bosco).",
+      "tipo": "danno diretto",
+      "rimane_in_gioco": false,
+      "fino_al_prossimo_turno": false
+    },
+    {
+      "numero": 2,
+      "nome": "Flesh to Stone",
+      "valore_lancio": "8+",
+      "descrizione": "Unità ottiene +2 Resistenza fino alla prossima fase magica.",
+      "tipo": "potenziamento",
+      "rimane_in_gioco": false,
+      "fino_al_prossimo_turno": true
+    },
+    {
+      "numero": 3,
+      "nome": "Throne of Vines",
+      "valore_lancio": "8+",
+      "descrizione": "Rimane in gioco; il mago ignora miscast su 2+ e potenzia altri incantesimi della Vita.",
+      "tipo": "potenziamento",
+      "rimane_in_gioco": true,
+      "fino_al_prossimo_turno": false
+    },
+    {
+      "numero": 4,
+      "nome": "Shield of Thorns",
+      "valore_lancio": "9+",
+      "descrizione": "Rimane in gioco; unità nemiche in contatto subiscono 2D6 colpi Forza 3.",
+      "tipo": "potenziamento",
+      "rimane_in_gioco": true,
+      "fino_al_prossimo_turno": false
+    },
+    {
+      "numero": 5,
+      "nome": "Regrowth",
+      "valore_lancio": "12+",
+      "descrizione": "Ripristina D3+1 ferite o modelli caduti nell'unità.",
+      "tipo": "potenziamento",
+      "rimane_in_gioco": false,
+      "fino_al_prossimo_turno": false
+    },
+    {
+      "numero": 6,
+      "nome": "The Dwellers Below",
+      "valore_lancio": "18+",
+      "descrizione": "Ogni modello nell'unità bersaglio deve superare test Forza o viene rimosso senza salvezza.",
+      "tipo": "danno diretto",
+      "rimane_in_gioco": false,
+      "fino_al_prossimo_turno": false
+    }
+  ],
+  "Cieli": [
+    {
+      "numero": 0,
+      "nome": "Iceshard Blizzard",
+      "valore_lancio": "7+",
+      "descrizione": "Unità subisce -1 per colpire e -1 Leadership fino alla prossima fase magica.",
+      "tipo": "maledizione",
+      "rimane_in_gioco": false,
+      "fino_al_prossimo_turno": true
+    },
+    {
+      "numero": 1,
+      "nome": "Harmonic Convergence",
+      "valore_lancio": "6+",
+      "descrizione": "Unità può ritirare 1 nei tiri per colpire, ferire e salvezza fino alla prossima fase magica.",
+      "tipo": "potenziamento",
+      "rimane_in_gioco": false,
+      "fino_al_prossimo_turno": true
+    },
+    {
+      "numero": 2,
+      "nome": "Wind Blast",
+      "valore_lancio": "7+",
+      "descrizione": "Proiettile magico che spinge indietro il bersaglio; può infliggere colpi se urta ostacoli.",
+      "tipo": "proiettile magico",
+      "rimane_in_gioco": false,
+      "fino_al_prossimo_turno": false
+    },
+    {
+      "numero": 3,
+      "nome": "Curse of the Midnight Wind",
+      "valore_lancio": "10+",
+      "descrizione": "Unità deve ritirare 6 nei tiri per colpire, ferire e salvezza fino alla prossima fase magica.",
+      "tipo": "maledizione",
+      "rimane_in_gioco": false,
+      "fino_al_prossimo_turno": true
+    },
+    {
+      "numero": 4,
+      "nome": "Urannon's Thunderbolt",
+      "valore_lancio": "10+",
+      "descrizione": "Proiettile magico 24\" che infligge D6 colpi a Forza 6.",
+      "tipo": "proiettile magico",
+      "rimane_in_gioco": false,
+      "fino_al_prossimo_turno": false
+    },
+    {
+      "numero": 5,
+      "nome": "Comet of Casandora",
+      "valore_lancio": "12+",
+      "descrizione": "Piazza un segnalino; nei turni successivi può colpire con grande sagoma infliggendo danni ad area.",
+      "tipo": "vortice",
+      "rimane_in_gioco": true,
+      "fino_al_prossimo_turno": false
+    },
+    {
+      "numero": 6,
+      "nome": "Chain Lightning",
+      "valore_lancio": "15+",
+      "descrizione": "D6 colpi Forza 6 che possono rimbalzare su altre unità vicine.",
+      "tipo": "danno diretto",
+      "rimane_in_gioco": false,
+      "fino_al_prossimo_turno": false
+    }
+  ],
+  "Ombra": [
+    {
+      "numero": 0,
+      "nome": "Melkoth's Mystifying Miasma",
+      "valore_lancio": "5+",
+      "descrizione": "Riduce una caratteristica scelta dell'unità fino alla prossima fase magica.",
+      "tipo": "maledizione",
+      "rimane_in_gioco": false,
+      "fino_al_prossimo_turno": true
+    },
+    {
+      "numero": 1,
+      "nome": "Steed of Shadows",
+      "valore_lancio": "5+",
+      "descrizione": "Permette al bersaglio di muoversi come se fosse in volo.",
+      "tipo": "potenziamento",
+      "rimane_in_gioco": false,
+      "fino_al_prossimo_turno": false
+    },
+    {
+      "numero": 2,
+      "nome": "The Enfeebling Foe",
+      "valore_lancio": "10+",
+      "descrizione": "Unità nemica perde D3 Forza fino alla prossima fase magica.",
+      "tipo": "maledizione",
+      "rimane_in_gioco": true,
+      "fino_al_prossimo_turno": false
+    },
+    {
+      "numero": 3,
+      "nome": "The Withering",
+      "valore_lancio": "13+",
+      "descrizione": "Unità nemica perde D3 Resistenza fino alla prossima fase magica.",
+      "tipo": "maledizione",
+      "rimane_in_gioco": true,
+      "fino_al_prossimo_turno": false
+    },
+    {
+      "numero": 4,
+      "nome": "The Penumbral Pendulum",
+      "valore_lancio": "13+",
+      "descrizione": "Linea di danno che infligge colpi Forza 10 con Ferite Multiple (D3).",
+      "tipo": "danno diretto",
+      "rimane_in_gioco": false,
+      "fino_al_prossimo_turno": false
+    },
+    {
+      "numero": 5,
+      "nome": "Pit of Shades",
+      "valore_lancio": "14+",
+      "descrizione": "Sotto sagoma, i modelli devono superare test Iniziativa o vengono rimossi.",
+      "tipo": "vortice",
+      "rimane_in_gioco": false,
+      "fino_al_prossimo_turno": false
+    },
+    {
+      "numero": 6,
+      "nome": "Okkam's Mindrazor",
+      "valore_lancio": "18+",
+      "descrizione": "Unità usa Leadership al posto della Forza fino alla prossima fase magica.",
+      "tipo": "potenziamento",
+      "rimane_in_gioco": false,
+      "fino_al_prossimo_turno": true
+    }
+  ],
+  "Morte": [
+    {
+      "numero": 0,
+      "nome": "Spirit Leech",
+      "valore_lancio": "7+",
+      "descrizione": "Confronto Leadership tra mago e bersaglio; il perdente subisce una ferita senza salvezza.",
+      "tipo": "danno diretto",
+      "rimane_in_gioco": false,
+      "fino_al_prossimo_turno": false
+    },
+    {
+      "numero": 1,
+      "nome": "Aspect of the Dreadknight",
+      "valore_lancio": "4+",
+      "descrizione": "Bersaglio causa Terrore fino alla prossima fase magica.",
+      "tipo": "potenziamento",
+      "rimane_in_gioco": false,
+      "fino_al_prossimo_turno": true
+    },
+    {
+      "numero": 2,
+      "nome": "The Caress of Laniph",
+      "valore_lancio": "6+",
+      "descrizione": "Infligge 2D6 meno Forza del bersaglio in colpi senza armatura.",
+      "tipo": "danno diretto",
+      "rimane_in_gioco": false,
+      "fino_al_prossimo_turno": false
+    },
+    {
+      "numero": 3,
+      "nome": "Soulblight",
+      "valore_lancio": "9+",
+      "descrizione": "Unità nemica perde -1 Forza e -1 Resistenza fino alla prossima fase magica.",
+      "tipo": "maledizione",
+      "rimane_in_gioco": false,
+      "fino_al_prossimo_turno": true
+    },
+    {
+      "numero": 4,
+      "nome": "Doom and Darkness",
+      "valore_lancio": "10+",
+      "descrizione": "Unità subisce -3 Leadership fino alla prossima fase magica.",
+      "tipo": "maledizione",
+      "rimane_in_gioco": true,
+      "fino_al_prossimo_turno": false
+    },
+    {
+      "numero": 5,
+      "nome": "The Fate of Bjuna",
+      "valore_lancio": "13+",
+      "descrizione": "Un modello subisce 2D6 colpi a Forza 1D6 senza armatura.",
+      "tipo": "danno diretto",
+      "rimane_in_gioco": false,
+      "fino_al_prossimo_turno": false
+    },
+    {
+      "numero": 6,
+      "nome": "The Purple Sun of Xereus",
+      "valore_lancio": "15+",
+      "descrizione": "Vortice che si muove casualmente; modelli sotto devono superare test Iniziativa o vengono rimossi.",
+      "tipo": "vortice",
+      "rimane_in_gioco": true,
+      "fino_al_prossimo_turno": false
+    }
+  ]
+}

@@ -1,0 +1,578 @@
+{
+  "Fuoco": {
+    "lore_attribute": {
+      "lore_attribute_nome": "Kindleflame",
+      "lore_attribute_description": "All spells from the Lore of Fire are Flaming Attacks. In addition, if a direct damage or magic missile spell from the Lore of Fire is cast at a unit that has already been hit by a direct damage or magic missile spell from the Lore of Fire in the same Magic phase (even if cast by a different Wizard), the casting Wizard adds +D3 to his casting total.",
+      "relative_to": "Lore of Fire"
+    },
+    "spells": [
+      {
+        "numero": 0,
+        "nome": "Fireball",
+        "valore_lancio": "5+",
+        "descrizione": "Magic missile with a range of 24\" that causes D6 Strength 4 hits. Can be boosted to 36\" for 2D6 hits (cast on 10+) or 48\" for 3D6 hits (cast on 18+).",
+        "tipo": "proiettile magico",
+        "rimane_in_gioco": false,
+        "fino_al_prossimo_turno": false
+      },
+      {
+        "numero": 1,
+        "nome": "Cascading Fire-Cloak",
+        "valore_lancio": "5+",
+        "descrizione": "Augment spell on the Wizard and his unit. Remains in play: at the end of each Magic phase, any enemy unit in base contact immediately suffers 2D6 Strength 4 hits.",
+        "tipo": "potenziamento",
+        "rimane_in_gioco": true,
+        "fino_al_prossimo_turno": false
+      },
+      {
+        "numero": 2,
+        "nome": "Flaming Sword of Rhuin",
+        "valore_lancio": "8+",
+        "descrizione": "Augment spell with a range of 24\". The target unit has a +1 bonus when rolling to wound with all shooting and close combat attacks, and counts as having magical attacks and the Flaming Attacks special rule until the start of the caster's next Magic phase. Can be extended to 48\" (cast on 11+).",
+        "tipo": "potenziamento",
+        "rimane_in_gioco": false,
+        "fino_al_prossimo_turno": true
+      },
+      {
+        "numero": 3,
+        "nome": "The Burning Head",
+        "valore_lancio": "10+",
+        "descrizione": "Direct damage spell. Extend a straight line 18\" in length within the caster's front arc. Each model in the way suffers a Strength 4 hit. Units that suffer casualties must take a Panic test. Can extend the bounce to 36\" (cast on 13+).",
+        "tipo": "danno diretto",
+        "rimane_in_gioco": false,
+        "fino_al_prossimo_turno": false
+      },
+      {
+        "numero": 4,
+        "nome": "Piercing Bolts of Burning",
+        "valore_lancio": "10+",
+        "descrizione": "Magic missile with a range of 24\" that causes D3 Strength 4 hits for each rank of five or more models in the target unit. Can be extended to 48\" (cast on 13+).",
+        "tipo": "proiettile magico",
+        "rimane_in_gioco": false,
+        "fino_al_prossimo_turno": false
+      },
+      {
+        "numero": 5,
+        "nome": "Fulminating Flame Cage",
+        "valore_lancio": "11+",
+        "descrizione": "Hex spell with a range of 24\". The target unit immediately suffers D6 Strength 4 hits. If the unit moves for any reason, every model suffers an additional Strength 4 hit and the spell ends. If the unit does not move, the spell automatically ceases at the start of the caster's next Magic phase. Can be extended to 48\" (cast on 14+).",
+        "tipo": "maledizione",
+        "rimane_in_gioco": false,
+        "fino_al_prossimo_turno": true
+      },
+      {
+        "numero": 6,
+        "nome": "Flame Storm",
+        "valore_lancio": "13+",
+        "descrizione": "Direct damage spell. Place the small round template anywhere within 30\" of the Wizard – it then scatters D6\". All models hit suffer a Strength 4 hit. Can use the large template instead (cast on 16+, scatters 2D6\").",
+        "tipo": "danno diretto",
+        "rimane_in_gioco": false,
+        "fino_al_prossimo_turno": false
+      }
+    ]
+  },
+  "Bestie": {
+    "lore_attribute": {
+      "lore_attribute_nome": "Wildheart",
+      "lore_attribute_description": "Spells from the Lore of Beasts are easier to cast on beasts or creatures attuned to the wilderness. If a spell from the Lore of Beasts is targeted on one or more units of war beasts, cavalry, monstrous beasts, monstrous cavalry, chariots, monsters, swarms, or any unit from Warhammer Armies: Beastmen, then the casting difficulty of the spell is reduced by 1.",
+      "relative_to": "Lore of Beasts"
+    },
+    "spells": [
+      {
+        "numero": 0,
+        "nome": "Wyssan's Wildform",
+        "valore_lancio": "10+",
+        "descrizione": "Augment spell with a range of 12\". The target unit gains +1 Strength and +1 Toughness until the start of the caster's next Magic phase. Can be extended to 24\" (cast on 13+).",
+        "tipo": "potenziamento",
+        "rimane_in_gioco": false,
+        "fino_al_prossimo_turno": true
+      },
+      {
+        "numero": 1,
+        "nome": "The Flock of Doom",
+        "valore_lancio": "5+",
+        "descrizione": "Magic missile with a range of 24\" that causes 2D6 Strength 2 hits. Can be extended to 48\" (cast on 8+).",
+        "tipo": "proiettile magico",
+        "rimane_in_gioco": false,
+        "fino_al_prossimo_turno": false
+      },
+      {
+        "numero": 2,
+        "nome": "Pann's Impenetrable Pelt",
+        "valore_lancio": "8+",
+        "descrizione": "Augment spell cast upon the Wizard or another friendly character within 12\". The target gains +3 Toughness until the start of the caster's next Magic phase. Can instead target all friendly characters within 12\" (cast on 16+).",
+        "tipo": "potenziamento",
+        "rimane_in_gioco": false,
+        "fino_al_prossimo_turno": true
+      },
+      {
+        "numero": 3,
+        "nome": "The Amber Spear",
+        "valore_lancio": "9+",
+        "descrizione": "Magic missile with a range of 24\". Inflicts a single Strength 6 hit with Multiple Wounds (D3) that penetrates ranks like a bolt thrower shot. No armour saves permitted. Boosted version: Strength 10, Multiple Wounds (D6) (cast on 15+).",
+        "tipo": "proiettile magico",
+        "rimane_in_gioco": false,
+        "fino_al_prossimo_turno": false
+      },
+      {
+        "numero": 4,
+        "nome": "The Curse of Anraheir",
+        "valore_lancio": "10+",
+        "descrizione": "Hex spell with a range of 36\". The target unit suffers -1 to all To Hit rolls (shooting and close combat) and treats all terrain as dangerous, failing Dangerous Terrain tests on a 1 or 2, until the start of the caster's next Magic phase. Can be extended to 72\" (cast on 13+).",
+        "tipo": "maledizione",
+        "rimane_in_gioco": false,
+        "fino_al_prossimo_turno": true
+      },
+      {
+        "numero": 5,
+        "nome": "The Savage Beast of Horros",
+        "valore_lancio": "10+",
+        "descrizione": "Augment spell with a range of 12\" cast on a friendly character (including the Wizard himself). The model gains +3 Strength and +3 Attacks until the start of the caster's next Magic phase. Can instead target all friendly characters within 12\" (cast on 20+).",
+        "tipo": "potenziamento",
+        "rimane_in_gioco": false,
+        "fino_al_prossimo_turno": true
+      },
+      {
+        "numero": 6,
+        "nome": "Transformation of Kadon",
+        "valore_lancio": "16+",
+        "descrizione": "Remains in play. Augment spell cast only on the Wizard while on foot. He transmogrifies into a Feral Manticore, Black Hydra, or Horned Dragon. While transformed, the Wizard cannot cast spells or use magic items or mundane equipment. Wounds carry over between transformations. Boosted version: becomes a Magma Chimera or Great Fire Dragon (cast on 20+).",
+        "tipo": "potenziamento",
+        "rimane_in_gioco": true,
+        "fino_al_prossimo_turno": false
+      }
+    ]
+  },
+  "Metallo": {
+    "lore_attribute": {
+      "lore_attribute_nome": "Metalshifting",
+      "lore_attribute_description": "Magic missiles and direct damage spells from this Lore do not have a Strength – their To Wound score is always equal to the unmodified armour save of the target. No armour saves are permitted against wounds caused by spells from the Lore of Metal, which also always count as Flaming Attacks.",
+      "relative_to": "Lore of Metal"
+    },
+    "spells": [
+      {
+        "numero": 0,
+        "nome": "Searing Doom",
+        "valore_lancio": "10+",
+        "descrizione": "Magic missile with a range of 24\" that causes D6 hits. The To Wound score is always equal to the unmodified armour save of the target. No armour saves permitted. Boosted version: 2D6 hits (cast on 20+).",
+        "tipo": "proiettile magico",
+        "rimane_in_gioco": false,
+        "fino_al_prossimo_turno": false
+      },
+      {
+        "numero": 1,
+        "nome": "Plague of Rust",
+        "valore_lancio": "7+",
+        "descrizione": "Hex spell with a range of 24\". The target's armour save is permanently reduced by one point for the rest of the game. Can be repeatedly cast on the same target. Can be extended to 48\" (cast on 10+).",
+        "tipo": "maledizione",
+        "rimane_in_gioco": false,
+        "fino_al_prossimo_turno": false
+      },
+      {
+        "numero": 2,
+        "nome": "Enchanted Blades of Aiban",
+        "valore_lancio": "9+",
+        "descrizione": "Augment spell with a range of 24\". The target unit has a +1 bonus when rolling to hit with all shooting and close combat attacks, and all attacks count as magical and have the Armour Piercing special rule until the start of the caster's next Magic phase. Can be extended to 48\" (cast on 12+).",
+        "tipo": "potenziamento",
+        "rimane_in_gioco": false,
+        "fino_al_prossimo_turno": true
+      },
+      {
+        "numero": 3,
+        "nome": "Glittering Robe",
+        "valore_lancio": "9+",
+        "descrizione": "Augment spell with a range of 12\". The target unit has the Scaly Skin (5+) special rule until the start of the caster's next Magic phase. Can instead target all friendly units within 12\" (cast on 16+).",
+        "tipo": "potenziamento",
+        "rimane_in_gioco": false,
+        "fino_al_prossimo_turno": true
+      },
+      {
+        "numero": 4,
+        "nome": "Gehenna's Golden Hounds",
+        "valore_lancio": "9+",
+        "descrizione": "Direct damage spell with a range of 12\". Choose a single enemy model – it suffers D6 hits. A character in a unit may be singled out, though he is allowed a Look Out Sir! roll for each hit. No armour saves permitted. Can be extended to 24\" (cast on 12+).",
+        "tipo": "danno diretto",
+        "rimane_in_gioco": false,
+        "fino_al_prossimo_turno": false
+      },
+      {
+        "numero": 5,
+        "nome": "Transmutation of Lead",
+        "valore_lancio": "12+",
+        "descrizione": "Hex spell with a range of 24\". The target suffers -1 to its Weapon Skill, Ballistic Skill and armour saves until the start of the caster's next Magic phase. Can be extended to 48\" (cast on 15+).",
+        "tipo": "maledizione",
+        "rimane_in_gioco": false,
+        "fino_al_prossimo_turno": true
+      },
+      {
+        "numero": 6,
+        "nome": "Final Transmutation",
+        "valore_lancio": "15+",
+        "descrizione": "Direct damage spell with a range of 18\". Roll a D6 for every model in the target unit – on a 5+ it is turned to gold and removed as a casualty with no saves of any kind. Models with more than one wound are only affected on a roll of 6. Any enemy unit within 12\" of the target must test for Stupidity at the start of their following turn. Can be extended to 36\" (cast on 18+).",
+        "tipo": "danno diretto",
+        "rimane_in_gioco": false,
+        "fino_al_prossimo_turno": false
+      }
+    ]
+  },
+  "Luce": {
+    "lore_attribute": {
+      "lore_attribute_nome": "Exorcism",
+      "lore_attribute_description": "Light Magic excels at the scourging and destruction of supernatural creatures. If a spell from the Lore of Light inflicts hits on an enemy unit, it will cause an extra D6 hits (e.g. 2D6 hits would become 3D6 hits) if the target is Undead or a Daemon.",
+      "relative_to": "Lore of Light"
+    },
+    "spells": [
+      {
+        "numero": 0,
+        "nome": "Shem's Burning Gaze",
+        "valore_lancio": "5+",
+        "descrizione": "Magic missile with a range of 24\" that causes D6 Strength 4 hits (Flaming Attacks). Can be extended to 48\" and Strength increased to 6 (cast on 15+).",
+        "tipo": "proiettile magico",
+        "rimane_in_gioco": false,
+        "fino_al_prossimo_turno": false
+      },
+      {
+        "numero": 1,
+        "nome": "Pha's Protection",
+        "valore_lancio": "6+",
+        "descrizione": "Augment spell with a range of 24\". All attacks against the target (shooting or close combat) suffer a -1 penalty to hit until the start of the caster's next Magic phase. Shooting attacks that do not use Ballistic Skill must roll 4+ on a D6 before firing or the shot is lost. Can instead affect all friendly units within 12\" (cast on 12+).",
+        "tipo": "potenziamento",
+        "rimane_in_gioco": false,
+        "fino_al_prossimo_turno": true
+      },
+      {
+        "numero": 2,
+        "nome": "The Speed of Light",
+        "valore_lancio": "8+",
+        "descrizione": "Augment spell with a range of 24\". The target unit has Weapon Skill 10 and Initiative 10 until the start of the caster's next Magic phase. Can instead affect all friendly units within 12\" (cast on 16+).",
+        "tipo": "potenziamento",
+        "rimane_in_gioco": false,
+        "fino_al_prossimo_turno": true
+      },
+      {
+        "numero": 3,
+        "nome": "Light of Battle",
+        "valore_lancio": "9+",
+        "descrizione": "Augment spell with a range of 12\". If fleeing, the target rallies immediately. The target will pass all Leadership tests (regardless of modifiers) until the start of the caster's next Magic phase. Can instead target all friendly units within 12\" (cast on 18+).",
+        "tipo": "potenziamento",
+        "rimane_in_gioco": false,
+        "fino_al_prossimo_turno": true
+      },
+      {
+        "numero": 4,
+        "nome": "Net of Amyntok",
+        "valore_lancio": "10+",
+        "descrizione": "Hex spell with a range of 24\". The target unit must pass a Strength test every time it moves, shoots or casts spells until the start of the caster's next Magic phase. If the test is failed, the unit cannot perform the desired action and suffers D6 Strength 4 hits. Can be extended to 48\" (cast on 13+).",
+        "tipo": "maledizione",
+        "rimane_in_gioco": false,
+        "fino_al_prossimo_turno": true
+      },
+      {
+        "numero": 5,
+        "nome": "Banishment",
+        "valore_lancio": "10+",
+        "descrizione": "Magic missile with a range of 24\" that causes 2D6 hits. The Strength of the hits is equal to 4 plus the number of Wizards that know spells from the Lore of Light within 12\" of the caster (not counting the caster himself). Successful ward saves must be re-rolled. Can be extended to 48\" (cast on 13+).",
+        "tipo": "proiettile magico",
+        "rimane_in_gioco": false,
+        "fino_al_prossimo_turno": false
+      },
+      {
+        "numero": 6,
+        "nome": "Birona's Timewarp",
+        "valore_lancio": "12+",
+        "descrizione": "Augment spell with a range of 12\". The target's Movement is doubled and its Attacks increased by 1. The unit also gains the Always Strikes First special rule until the start of the caster's next Magic phase. Can instead target all friendly units within 12\" (cast on 24+).",
+        "tipo": "potenziamento",
+        "rimane_in_gioco": false,
+        "fino_al_prossimo_turno": true
+      }
+    ]
+  },
+  "Vita": {
+    "lore_attribute": {
+      "lore_attribute_nome": "Lifebloom",
+      "lore_attribute_description": "When a spell from the Lore of Life is successfully cast, the Wizard (or another friendly model within 12\") instantly recovers a single Wound lost earlier in the battle.",
+      "relative_to": "Lore of Life"
+    },
+    "spells": [
+      {
+        "numero": 0,
+        "nome": "Earth Blood",
+        "valore_lancio": "8+",
+        "descrizione": "Augment spell cast upon the Wizard and his unit (if any). They have the Regeneration (5+) special rule until the start of the caster's next Magic phase.",
+        "tipo": "potenziamento",
+        "rimane_in_gioco": false,
+        "fino_al_prossimo_turno": true
+      },
+      {
+        "numero": 1,
+        "nome": "Awakening of the Wood",
+        "valore_lancio": "6+",
+        "descrizione": "Direct damage spell with a range of 18\" that causes D6 Strength 4 hits. If the target is even partially within a forest, the number of hits is increased to 2D6.",
+        "tipo": "danno diretto",
+        "rimane_in_gioco": false,
+        "fino_al_prossimo_turno": false
+      },
+      {
+        "numero": 2,
+        "nome": "Flesh to Stone",
+        "valore_lancio": "8+",
+        "descrizione": "Augment spell with a range of 24\". The target unit has +2 to its Toughness value until the start of the caster's next Magic phase.",
+        "tipo": "potenziamento",
+        "rimane_in_gioco": false,
+        "fino_al_prossimo_turno": true
+      },
+      {
+        "numero": 3,
+        "nome": "Throne of Vines",
+        "valore_lancio": "8+",
+        "descrizione": "Remains in play. Augment spell cast upon the Wizard. Whilst in effect, every time the Wizard miscasts, roll a dice – on a 2+ the miscast is ignored. Also enhances other Lore of Life spells: Earth Blood grants Regeneration (4+), Awakening of the Wood hits at Strength 6, Flesh to Stone adds +4 Toughness, Regrowth restores D6+1 wounds, Shield of Thorns hits at Strength 4.",
+        "tipo": "potenziamento",
+        "rimane_in_gioco": true,
+        "fino_al_prossimo_turno": false
+      },
+      {
+        "numero": 4,
+        "nome": "Shield of Thorns",
+        "valore_lancio": "9+",
+        "descrizione": "Remains in play. Augment spell with a range of 24\". At the end of each Magic phase, any enemy unit in base contact with the target suffers 2D6 Strength 3 hits.",
+        "tipo": "potenziamento",
+        "rimane_in_gioco": true,
+        "fino_al_prossimo_turno": false
+      },
+      {
+        "numero": 5,
+        "nome": "Regrowth",
+        "valore_lancio": "12+",
+        "descrizione": "Augment spell with a range of 24\". The target unit instantly recovers D3+1 Wounds' worth of slain models. Models are restored in strict order: champion first, then musician, then rank-and-file. The unit cannot exceed its starting size. Cannot heal characters or mounts. Can be extended to 48\" (cast on 15+).",
+        "tipo": "potenziamento",
+        "rimane_in_gioco": false,
+        "fino_al_prossimo_turno": false
+      },
+      {
+        "numero": 6,
+        "nome": "The Dwellers Below",
+        "valore_lancio": "18+",
+        "descrizione": "Direct damage spell with a range of 12\". Every model in the target unit must pass a Strength test or be slain, with no saves of any kind allowed. Can be extended to 24\" (cast on 21+).",
+        "tipo": "danno diretto",
+        "rimane_in_gioco": false,
+        "fino_al_prossimo_turno": false
+      }
+    ]
+  },
+  "Cieli": {
+    "lore_attribute": {
+      "lore_attribute_nome": "Roiling Skies",
+      "lore_attribute_description": "When a spell from the Lore of Heavens targets an enemy flying unit or a model with the Fly special rule, the target suffers D6 Strength 4 hits, in addition to any other effects caused by the spell.",
+      "relative_to": "Lore of Heavens"
+    },
+    "spells": [
+      {
+        "numero": 0,
+        "nome": "Iceshard Blizzard",
+        "valore_lancio": "7+",
+        "descrizione": "Hex spell with a range of 24\". The target suffers a -1 modifier to all To Hit rolls (both shooting and close combat) and to its Leadership until the start of the caster's next Magic phase. Shooting attacks that do not use Ballistic Skill must roll 4+ on a D6 before firing or the shot is lost. Can be extended to 48\" (cast on 10+).",
+        "tipo": "maledizione",
+        "rimane_in_gioco": false,
+        "fino_al_prossimo_turno": true
+      },
+      {
+        "numero": 1,
+        "nome": "Harmonic Convergence",
+        "valore_lancio": "6+",
+        "descrizione": "Augment spell with a range of 24\". Until the start of the caster's next Magic phase, the target re-rolls all To Hit, To Wound and armour save rolls of 1. Can instead target all friendly units within 12\" (cast on 12+).",
+        "tipo": "potenziamento",
+        "rimane_in_gioco": false,
+        "fino_al_prossimo_turno": true
+      },
+      {
+        "numero": 2,
+        "nome": "Wind Blast",
+        "valore_lancio": "7+",
+        "descrizione": "Magic missile with a range of 24\". The target is pushed D3+1\" directly away from the caster. If it contacts impassable terrain it stops 1\" away and suffers D6 Strength 3 hits. If it contacts another unit both units suffer D6 Strength 3 hits. Targets that cannot move still suffer D6 Strength 3 hits. Boosted version: pushes D6+2\" (cast on 14+).",
+        "tipo": "proiettile magico",
+        "rimane_in_gioco": false,
+        "fino_al_prossimo_turno": false
+      },
+      {
+        "numero": 3,
+        "nome": "Curse of the Midnight Wind",
+        "valore_lancio": "10+",
+        "descrizione": "Hex spell with a range of 24\". The target must re-roll all 6s when rolling to hit, to wound and armour saves until the start of the caster's next Magic phase. Can instead target all enemy units within 12\" (cast on 20+).",
+        "tipo": "maledizione",
+        "rimane_in_gioco": false,
+        "fino_al_prossimo_turno": true
+      },
+      {
+        "numero": 4,
+        "nome": "Urannon's Thunderbolt",
+        "valore_lancio": "10+",
+        "descrizione": "Magic missile with a range of 24\" that causes D6 Strength 6 hits. Can be extended to 48\" (cast on 13+).",
+        "tipo": "proiettile magico",
+        "rimane_in_gioco": false,
+        "fino_al_prossimo_turno": false
+      },
+      {
+        "numero": 5,
+        "nome": "Comet of Casandora",
+        "valore_lancio": "12+",
+        "descrizione": "Remains in play. Cast upon a fixed point on the tabletop – place a marker there. At the start of each player's Magic phase roll a D6: on 1-3 nothing happens but place another marker; on 4-6 the comet strikes all units within 2D6\" for 2D6 hits (+1 per marker) at Strength equal to 4 plus the number of markers. Cannot be dispelled. Boosted version: starts with two counters and two are added each time it fails to land (cast on 24+).",
+        "tipo": "vortice",
+        "rimane_in_gioco": true,
+        "fino_al_prossimo_turno": false
+      },
+      {
+        "numero": 6,
+        "nome": "Chain Lightning",
+        "valore_lancio": "15+",
+        "descrizione": "Direct damage spell with a range of 24\" that causes D6 Strength 6 hits. Once resolved, roll a D6: on a 3 or more, choose an enemy unit within 6\" of the last target – it suffers D6 Strength 6 hits. Keep rolling for further victims until the roll is failed or there are no more viable targets. A unit can only be the target of Chain Lightning once per Magic phase.",
+        "tipo": "danno diretto",
+        "rimane_in_gioco": false,
+        "fino_al_prossimo_turno": false
+      }
+    ]
+  },
+  "Ombra": {
+    "lore_attribute": {
+      "lore_attribute_nome": "Smoke and Mirrors",
+      "lore_attribute_description": "After a spell from the Lore of Shadow is successfully cast and resolved, the casting Wizard can choose to immediately swap places with a friendly character of the same troop type anywhere within 18\".",
+      "relative_to": "Lore of Shadow"
+    },
+    "spells": [
+      {
+        "numero": 0,
+        "nome": "Melkoth's Mystifying Miasma",
+        "valore_lancio": "5+",
+        "descrizione": "Hex spell with a range of 48\". The target unit's Weapon Skill, Ballistic Skill, Initiative or Movement (choose which) is reduced by D3 (to a minimum of 1) until the start of the caster's next Magic phase. Boosted version: reduces all four characteristics by the same D3 roll (cast on 10+).",
+        "tipo": "maledizione",
+        "rimane_in_gioco": false,
+        "fino_al_prossimo_turno": true
+      },
+      {
+        "numero": 1,
+        "nome": "Steed of Shadows",
+        "valore_lancio": "5+",
+        "descrizione": "Augment spell cast on the Wizard or a friendly character within 12\". The target immediately makes a move using the Fly special rule as if it were the Remaining Moves sub-phase.",
+        "tipo": "potenziamento",
+        "rimane_in_gioco": false,
+        "fino_al_prossimo_turno": false
+      },
+      {
+        "numero": 2,
+        "nome": "The Enfeebling Foe",
+        "valore_lancio": "10+",
+        "descrizione": "Remains in play. Hex spell with a range of 18\". All models in the target unit have their Strength reduced by D3 (to a minimum of 1) for the duration of the spell. Can be extended to 36\" (cast on 13+).",
+        "tipo": "maledizione",
+        "rimane_in_gioco": true,
+        "fino_al_prossimo_turno": false
+      },
+      {
+        "numero": 3,
+        "nome": "The Withering",
+        "valore_lancio": "13+",
+        "descrizione": "Remains in play. Hex spell with a range of 18\". All models in the target unit have their Toughness reduced by D3 (to a minimum of 1) for the duration of the spell. Can be extended to 36\" (cast on 16+).",
+        "tipo": "maledizione",
+        "rimane_in_gioco": true,
+        "fino_al_prossimo_turno": false
+      },
+      {
+        "numero": 4,
+        "nome": "The Penumbral Pendulum",
+        "valore_lancio": "13+",
+        "descrizione": "Direct damage spell. Extend a straight line 6D6\" in length directly away from the caster. Each model in the way must pass an Initiative test or suffer a Strength 10 hit causing Multiple Wounds (D3). Boosted version: doubles the range (cast on 18+).",
+        "tipo": "danno diretto",
+        "rimane_in_gioco": false,
+        "fino_al_prossimo_turno": false
+      },
+      {
+        "numero": 5,
+        "nome": "Pit of Shades",
+        "valore_lancio": "14+",
+        "descrizione": "Direct damage spell. Place the small round template anywhere within 24\" – it then scatters D6\". All models underneath must pass an Initiative test or be dragged to their doom (removed as casualties with no saves of any kind allowed). Boosted version: large template, scatters 2D6\" (cast on 17+).",
+        "tipo": "danno diretto",
+        "rimane_in_gioco": false,
+        "fino_al_prossimo_turno": false
+      },
+      {
+        "numero": 6,
+        "nome": "Okkam's Mindrazor",
+        "valore_lancio": "18+",
+        "descrizione": "Augment spell with a range of 18\". Models in the target unit use their Leadership instead of Strength when rolling to wound with all close combat attacks (Strength bonuses from weapons are ignored) until the start of the caster's next Magic phase. Can be extended to 36\" (cast on 21+).",
+        "tipo": "potenziamento",
+        "rimane_in_gioco": false,
+        "fino_al_prossimo_turno": true
+      }
+    ]
+  },
+  "Morte": {
+    "lore_attribute": {
+      "lore_attribute_nome": "Life Leeching",
+      "lore_attribute_description": "When a Lore of Death spell is resolved, roll a D6 for each unsaved wound caused by the spell (models removed by the Purple Sun of Xereus each add a number of dice equal to their Wounds characteristic). For each 5 or 6 rolled on these additional dice, the Wizard immediately adds a die to his army's power pool.",
+      "relative_to": "Lore of Death"
+    },
+    "spells": [
+      {
+        "numero": 0,
+        "nome": "Spirit Leech",
+        "valore_lancio": "7+",
+        "descrizione": "Direct damage spell with a range of 12\" that targets a single enemy model (even a character in a unit). Both caster and target roll a D6 and add their respective unmodified Leadership values. For every point the caster wins by, the target suffers a wound with no armour saves allowed. Can be extended to 24\" (cast on 10+).",
+        "tipo": "danno diretto",
+        "rimane_in_gioco": false,
+        "fino_al_prossimo_turno": false
+      },
+      {
+        "numero": 1,
+        "nome": "Aspect of the Dreadknight",
+        "valore_lancio": "4+",
+        "descrizione": "Augment spell with a range of 24\". The target unit causes Fear until the start of the caster's next Magic phase. Boosted version: causes Terror instead of Fear (cast on 9+).",
+        "tipo": "potenziamento",
+        "rimane_in_gioco": false,
+        "fino_al_prossimo_turno": true
+      },
+      {
+        "numero": 2,
+        "nome": "The Caress of Laniph",
+        "valore_lancio": "6+",
+        "descrizione": "Direct damage spell with a range of 12\" that targets a single enemy model (even a character in a unit). The target suffers a number of hits equal to 2D6 minus its own Strength. Hits cause a wound on a roll of 4+, with no armour saves allowed. Can be extended to 24\" (cast on 12+).",
+        "tipo": "danno diretto",
+        "rimane_in_gioco": false,
+        "fino_al_prossimo_turno": false
+      },
+      {
+        "numero": 3,
+        "nome": "Soulblight",
+        "valore_lancio": "9+",
+        "descrizione": "Hex spell with a range of 24\". The target has -1 Strength and -1 Toughness (to a minimum of 1) until the start of the caster's next Magic phase. Can instead target all enemy units within 24\" (cast on 18+).",
+        "tipo": "maledizione",
+        "rimane_in_gioco": false,
+        "fino_al_prossimo_turno": true
+      },
+      {
+        "numero": 4,
+        "nome": "Doom and Darkness",
+        "valore_lancio": "10+",
+        "descrizione": "Remains in play. Hex spell with a range of 24\". The target suffers a -3 penalty to its Leadership. Can be extended to 48\" (cast on 13+).",
+        "tipo": "maledizione",
+        "rimane_in_gioco": true,
+        "fino_al_prossimo_turno": false
+      },
+      {
+        "numero": 5,
+        "nome": "The Fate of Bjuna",
+        "valore_lancio": "13+",
+        "descrizione": "Direct damage spell with a range of 12\" that targets a single enemy model (even a character in a unit). The target suffers a number of hits equal to 2D6 minus its own Toughness. Hits cause a wound on a roll of 2+, with no armour saves allowed. If the target survives, it is subject to Stupidity for the remainder of the game.",
+        "tipo": "danno diretto",
+        "rimane_in_gioco": false,
+        "fino_al_prossimo_turno": false
+      },
+      {
+        "numero": 6,
+        "nome": "The Purple Sun of Xereus",
+        "valore_lancio": "15+",
+        "descrizione": "Remains in play. Magical vortex using the small round template. The player nominates the direction it will move. Each turn it travels a number of inches equal to the artillery dice result multiplied by 3. Any model touched must pass an Initiative test or be slain outright with no saves of any kind. If the artillery dice shows a misfire, the template moves using the scatter dice and a D6. In subsequent turns a misfire causes the Purple Sun to collapse and be removed. Boosted version: uses the large round template (cast on 25+).",
+        "tipo": "vortice",
+        "rimane_in_gioco": true,
+        "fino_al_prossimo_turno": false
+      }
+    ]
+  }
+}

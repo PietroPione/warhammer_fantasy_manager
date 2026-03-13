@@ -1,0 +1,74 @@
+{
+  "Lore_of_the_Wild": {
+    "lore_attribute": {
+      "lore_attribute_nome": null,
+      "lore_attribute_description": null,
+      "relative_to": "Lore of the Wild"
+    },
+    "spells": [
+      {
+        "numero": 0,
+        "nome": "Bestial Surge",
+        "valore_lancio": "7+",
+        "descrizione": "Augment spell. All friendly units within 6\" immediately move D6+1\" (roll separately for each) towards the nearest visible enemy unit by the shortest route, applying usual terrain/wheeling penalties. If no enemy is visible, they move directly forwards. Units stop within 1\" of another unit. Fleeing units are unaffected.",
+        "tipo": "potenziamento",
+        "rimane_in_gioco": false,
+        "fino_al_prossimo_turno": false
+      },
+      {
+        "numero": 1,
+        "nome": "Viletide",
+        "valore_lancio": "7+",
+        "descrizione": "Magic missile with a range of 24\". The target unit takes 5D6 Strength 1 hits.",
+        "tipo": "proiettile magico",
+        "rimane_in_gioco": false,
+        "fino_al_prossimo_turno": false
+      },
+      {
+        "numero": 2,
+        "nome": "Devolve",
+        "valore_lancio": "9+",
+        "descrizione": "All enemy units within 12\" must take a Leadership test. If the test is failed, the unit suffers a number of wounds equal to the amount the test was failed by. No armour saves may be taken against wounds caused by this spell.",
+        "tipo": "danno diretto",
+        "rimane_in_gioco": false,
+        "fino_al_prossimo_turno": false
+      },
+      {
+        "numero": 3,
+        "nome": "Bray-scream",
+        "valore_lancio": "10+",
+        "descrizione": "Choose a friendly character within 12\" (which can be the shaman himself). The model immediately makes a breath weapon attack, resolved at Strength 3, with no armour saves allowed.",
+        "tipo": "potenziamento",
+        "rimane_in_gioco": false,
+        "fino_al_prossimo_turno": false
+      },
+      {
+        "numero": 4,
+        "nome": "Traitor-Kin",
+        "valore_lancio": "10+",
+        "descrizione": "All enemy models within 12\" riding a mount of any kind suffer a number of hits equal to the Attacks characteristic of their mount, at the same Strength. Monsters with handlers and creatures that pull chariots are similarly affected. Armour save bonuses for being mounted and for barding are not used.",
+        "tipo": "danno diretto",
+        "rimane_in_gioco": false,
+        "fino_al_prossimo_turno": false
+      },
+      {
+        "numero": 5,
+        "nome": "Mantle of Ghorok",
+        "valore_lancio": "13+",
+        "descrizione": "Choose a friendly character within 6\" (can be the shaman himself). The model gains +D6 Strength and +D6 Attacks (both to a maximum of 10) until the end of the following player turn. Additionally, if one or more 6s are rolled, the model also suffers a wound with no saves of any kind possible.",
+        "tipo": "potenziamento",
+        "rimane_in_gioco": false,
+        "fino_al_prossimo_turno": false
+      },
+      {
+        "numero": 6,
+        "nome": "Savage Dominion",
+        "valore_lancio": "16+",
+        "descrizione": "The shaman summons one of the following: Jabberslythe, Giant or Ghorgon. Place a model with its base touching any table edge. While the shaman controls the beast, he may not cast or dispel spells or attack in close combat. Every time the beast suffers a wound, the shaman must make a Toughness test or take a wound (no saves). If the shaman is killed, the beast is immediately removed. The beast cannot be voluntarily dismissed or dispelled.",
+        "tipo": "speciale",
+        "rimane_in_gioco": true,
+        "fino_al_prossimo_turno": false
+      }
+    ]
+  }
+}

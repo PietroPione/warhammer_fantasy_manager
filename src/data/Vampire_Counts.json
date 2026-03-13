@@ -1,0 +1,74 @@
+{
+  "Lore_of_the_Vampires": {
+    "lore_attribute": {
+      "lore_attribute_nome": "The Curse of Undeath",
+      "lore_attribute_description": "When a spell from the Lore of the Vampires is successfully cast, the Wizard (or another friendly model within 12\") instantly recovers a single Wound lost earlier in the battle.",
+      "relative_to": "Lore of the Vampires"
+    },
+    "spells": [
+      {
+        "numero": 0,
+        "nome": "Invocation of Nehek",
+        "valore_lancio": "6+",
+        "descrizione": "Signature Spell. Augment spell targeting all friendly Undead units within 6\". Infantry gain D6 + the caster's Wizard level in Wounds (roll for each unit); other troop types gain 1 + the caster's Wizard level in Wounds. Models with the Vampiric, Ethereal or Large Target special rules can never regain more than 1 Wound per successful casting. Wounds are distributed as described in Resurrecting Fallen Warriors. Can target within 12\" (cast on 12+) or within 18\" (cast on 18+).",
+        "tipo": "potenziamento",
+        "rimane_in_gioco": false,
+        "fino_al_prossimo_turno": false
+      },
+      {
+        "numero": 1,
+        "nome": "Vanhel's Danse Macabre",
+        "valore_lancio": "6+",
+        "descrizione": "Augment spell targeting a friendly Undead unit within 12\". The target unit re-rolls failed To Hit rolls in close combat until the start of the caster's next Magic phase. In addition, if the target unit is unengaged, it can immediately make a move of up to 8\" in the same way as a normal move in the Remaining Moves sub-phase. Can target all friendly Undead units within 12\" (cast on 12+).",
+        "tipo": "potenziamento",
+        "rimane_in_gioco": false,
+        "fino_al_prossimo_turno": true
+      },
+      {
+        "numero": 2,
+        "nome": "Hellish Vigour",
+        "valore_lancio": "8+",
+        "descrizione": "Augment spell targeting a friendly Undead unit within 12\". The unit re-rolls failed To Wound rolls in Close Combat until the start of the caster's next Magic phase. Can target all friendly Undead units within 12\" (cast on 16+).",
+        "tipo": "potenziamento",
+        "rimane_in_gioco": false,
+        "fino_al_prossimo_turno": true
+      },
+      {
+        "numero": 3,
+        "nome": "Gaze of Nagash",
+        "valore_lancio": "9+",
+        "descrizione": "Magic missile with a range of 24\" that causes 2D6 Strength 4 hits. Can extend to 48\" (cast on 12+).",
+        "tipo": "proiettile magico",
+        "rimane_in_gioco": false,
+        "fino_al_prossimo_turno": false
+      },
+      {
+        "numero": 4,
+        "nome": "Raise Dead",
+        "valore_lancio": "9+",
+        "descrizione": "Special spell with a range of 18\". Brings a new unit of Zombies into play. Choose a point on the battlefield (need not be in line of sight or forward arc). Roll 2D6+3 to determine the number of models. Can instead summon Skeleton Warriors (cast on 14+). Unit must be wholly within range, at least 1\" away from all units, buildings and impassable terrain, in any legal formation with at least five models in the front rank. No upgrades or command models. Cannot be dispelled and does not award victory points.",
+        "tipo": "speciale",
+        "rimane_in_gioco": false,
+        "fino_al_prossimo_turno": false
+      },
+      {
+        "numero": 5,
+        "nome": "Curse of Years",
+        "valore_lancio": "12+",
+        "descrizione": "Remains in play. Hex spell with a range of 18\". When cast, roll a D6 for every model in the target unit – on a 6 the model suffers a Wound. At the end of the next Magic phase, roll again; suffer a Wound on a 5+, and so on, to a maximum of 2+. No armour saves are allowed against wounds caused by Curse of Years.",
+        "tipo": "maledizione",
+        "rimane_in_gioco": true,
+        "fino_al_prossimo_turno": false
+      },
+      {
+        "numero": 6,
+        "nome": "Wind of Death",
+        "valore_lancio": "15+",
+        "descrizione": "Remains in play. Magical vortex using the small round template. Player nominates direction. Template moves artillery dice × 3 inches. Any unit beneath or passed over takes D6 Strength 3 hits for each rank of models in the unit (no armour saves). Misfire: centre on caster, scatter dice + D6, moves D6 inches in scatter direction. In subsequent turns: moves randomly by artillery dice. Misfire: Wind of Death dissipates. Can use large template with Strength 4 (cast on 25+).",
+        "tipo": "vortice",
+        "rimane_in_gioco": true,
+        "fino_al_prossimo_turno": false
+      }
+    ]
+  }
+}

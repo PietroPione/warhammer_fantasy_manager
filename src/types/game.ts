@@ -1,10 +1,16 @@
-export type SpellType = 'untilNextTurn' | 'remainsInPlay';
+export type SpellType = 'noDuration' | 'untilNextTurn' | 'remainsInPlay';
 
 export interface Spell {
   id: string;
   name: string;
   type: SpellType;
   castInTurn: number;
+  isRemainsInPlayActive?: boolean;
+  isUntilNextTurnActive?: boolean;
+  target?: string;
+  castingValue?: string;
+  description?: string;
+  category?: string;
 }
 
 export interface Wizard {
@@ -12,9 +18,18 @@ export interface Wizard {
   name: string;
   level: 1 | 2 | 3 | 4 | 5;
   spheres: string[];
+  sphereId?: string;
+  loreId?: string;
+  isSapiente?: boolean;
   spells: Spell[];
   hasDispelScroll: boolean;
   isDispelScrollUsed: boolean;
+}
+
+export interface MagicPhaseData {
+  turn: number;
+  powerDice: number;
+  dispelDice: number;
 }
 
 export interface Player {
@@ -23,6 +38,9 @@ export interface Player {
   army: string;
   reRolls: number;
   maxReRolls: number;
+  lastMagicPhaseTurn?: number;
+  completedMagicPhaseTurn?: number;
+  currentMagicPhase?: MagicPhaseData;
   wizards: Wizard[];
 }
 

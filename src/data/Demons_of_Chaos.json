@@ -1,0 +1,218 @@
+{
+  "Lore_of_Tzeentch": {
+    "lore_attribute": {
+      "lore_attribute_nome": "Fires of Change",
+      "lore_attribute_description": "When a Daemon casts a spell from the Lore of Tzeentch that causes one or more unsaved Wounds, choose a unit of Pink Horrors or Screamers within 12\" of the caster, and roll a D6 for each Wound caused (excluding Wounds caused by the Warpflame special rule). If Pink Horrors: add 1 model per result of 4, 5 or 6. If Screamers: add 1 model per result of 6. Models are added one at a time to the back rank. Models that cannot be placed are lost, have no upgrades and don't award victory points.",
+      "relative_to": "Lore of Tzeentch"
+    },
+    "spells": [
+      {
+        "numero": 0,
+        "nome": "Blue Fire of Tzeentch",
+        "valore_lancio": "5+",
+        "descrizione": "Signature Spell. Magic missile with a range of 24\" that causes D6 Strength D6 hits with the Warpflame special rule. Can extend the range to 48\" (cast on 8+).",
+        "tipo": "proiettile magico",
+        "rimane_in_gioco": false,
+        "fino_al_prossimo_turno": false
+      },
+      {
+        "numero": 1,
+        "nome": "Treason of Tzeentch",
+        "valore_lancio": "7+",
+        "descrizione": "Hex spell with a range of 24\". Until the start of the caster's next Magic phase, the target unit must use the lowest Leadership value in the unit (instead of the highest) and cannot benefit from the Inspiring Presence or Hold Your Ground! special rules. Can extend to 48\" (cast on 10+).",
+        "tipo": "maledizione",
+        "rimane_in_gioco": false,
+        "fino_al_prossimo_turno": true
+      },
+      {
+        "numero": 2,
+        "nome": "Pink Fire of Tzeentch",
+        "valore_lancio": "8+",
+        "descrizione": "Direct damage spell. Place the teardrop-shaped template with its narrow end touching the front of the Wizard's base aimed at the target. Roll the artillery dice and move the template forwards the number of inches indicated. All models underneath suffer a Strength D6 hit with the Warpflame special rule (roll once for Strength). If a misfire is rolled, the template does not move forwards.",
+        "tipo": "danno diretto",
+        "rimane_in_gioco": false,
+        "fino_al_prossimo_turno": false
+      },
+      {
+        "numero": 3,
+        "nome": "Bolt of Change",
+        "valore_lancio": "8+",
+        "descrizione": "Magic missile with a range of 24\". Inflicts a single Strength D6+4 hit with Multiple Wounds (D3) and Warpflame, then penetrates ranks like a bolt thrower shot. No armour saves permitted.",
+        "tipo": "proiettile magico",
+        "rimane_in_gioco": false,
+        "fino_al_prossimo_turno": false
+      },
+      {
+        "numero": 4,
+        "nome": "Glean Magic",
+        "valore_lancio": "8+",
+        "descrizione": "Direct damage spell targeting a single enemy Wizard within 18\". Both roll a D6 and add their Wizard level. If target's total is higher, nothing happens. Otherwise, target suffers a Strength 3 hit with Warpflame, loses one Wizard level (min 0) and forgets one randomly determined spell (not a bound spell). If caster doesn't already know the spell, he immediately gains it.",
+        "tipo": "danno diretto",
+        "rimane_in_gioco": false,
+        "fino_al_prossimo_turno": false
+      },
+      {
+        "numero": 5,
+        "nome": "Tzeentch's Firestorm",
+        "valore_lancio": "13+",
+        "descrizione": "Direct damage spell. Place the small round template anywhere within 30\" – it then scatters D6\". All models hit suffer a Strength D6 hit with the Warpflame special rule (roll once for Strength). Can use the large round template instead (cast on 16+, scatters 2D6\").",
+        "tipo": "danno diretto",
+        "rimane_in_gioco": false,
+        "fino_al_prossimo_turno": false
+      },
+      {
+        "numero": 6,
+        "nome": "Infernal Gateway",
+        "valore_lancio": "16+",
+        "descrizione": "Direct damage spell with a range of 24\". The target suffers 2D6 Strength 2D6 hits with the Warpflame special rule. Roll for the Strength first. If 11 or 12 is rolled, the hits are resolved at Strength 10 and the unit suffers 3D6 hits rather than 2D6.",
+        "tipo": "danno diretto",
+        "rimane_in_gioco": false,
+        "fino_al_prossimo_turno": false
+      }
+    ]
+  },
+  "Lore_of_Nurgle": {
+    "lore_attribute": {
+      "lore_attribute_nome": "Children of Nurgle",
+      "lore_attribute_description": "When a Daemon casts a spell from the Lore of Nurgle that causes one or more unsaved Wounds, choose a unit of Plaguebearers or Nurglings within 12\" of the caster, and roll a D6 for each Wound caused. If Plaguebearers: add 1 model per result of 5 or 6. If Nurglings: add 1 base per result of 6. Models added one at a time to the back rank. Models that cannot be placed are lost, have no upgrades and don't award victory points.",
+      "relative_to": "Lore of Nurgle"
+    },
+    "spells": [
+      {
+        "numero": 0,
+        "nome": "Stream of Corruption",
+        "valore_lancio": "7+",
+        "descrizione": "Signature Spell. Direct damage spell. Place the teardrop-shaped template with its narrow end touching the front of the Wizard's base and the large end over the target. All models underneath must pass a Toughness test or suffer a Wound with no armour saves allowed.",
+        "tipo": "danno diretto",
+        "rimane_in_gioco": false,
+        "fino_al_prossimo_turno": false
+      },
+      {
+        "numero": 1,
+        "nome": "Miasma of Pestilence",
+        "valore_lancio": "5+",
+        "descrizione": "Augment spell with a range of 18\". Until the start of the caster's next Magic phase, all enemy units in base contact with the target unit reduce their Weapon Skill and Initiative by 1 (to a minimum of 1). Can instead reduce WS and Initiative of all enemy units in base contact with target by D3 (cast on 10+).",
+        "tipo": "potenziamento",
+        "rimane_in_gioco": false,
+        "fino_al_prossimo_turno": true
+      },
+      {
+        "numero": 2,
+        "nome": "Blades of Putrefaction",
+        "valore_lancio": "8+",
+        "descrizione": "Augment spell with a range of 12\". The target unit's close combat attacks gain the Poisoned Attacks special rule until the start of the caster's next Magic phase. If a model targeted by this spell already has Poisoned Attacks, its Attacks wound the target automatically on a To Hit roll of 5 as well as 6.",
+        "tipo": "potenziamento",
+        "rimane_in_gioco": false,
+        "fino_al_prossimo_turno": true
+      },
+      {
+        "numero": 3,
+        "nome": "Curse of the Leper",
+        "valore_lancio": "10+",
+        "descrizione": "Can be cast on any unit (friend or foe) within 18\". If cast on a friendly unit: augment that increases Toughness by D3 (to a maximum of 10). If cast on an enemy unit: hex that reduces Toughness by D3 (to a minimum of 1). Both effects last until the start of the caster's next Magic phase. Can extend the range to 36\" (cast on 13+).",
+        "tipo": "speciale",
+        "rimane_in_gioco": false,
+        "fino_al_prossimo_turno": true
+      },
+      {
+        "numero": 4,
+        "nome": "Rancid Visitations",
+        "valore_lancio": "10+",
+        "descrizione": "Magic missile with a range of 18\" that inflicts D6 Strength 5 hits. The target must then immediately pass a Toughness test or suffer a further D6 Strength 5 hits. The target must keep testing its Toughness in this manner until a test is passed or the target is removed as a casualty.",
+        "tipo": "proiettile magico",
+        "rimane_in_gioco": false,
+        "fino_al_prossimo_turno": false
+      },
+      {
+        "numero": 5,
+        "nome": "Fleshy Abundance",
+        "valore_lancio": "11+",
+        "descrizione": "Augment spell with a range of 18\". Until the start of the caster's next Magic phase, the target has the Regeneration (5+) special rule. If the target already has the Regeneration special rule, its Regeneration saving throws are instead improved by one (to a maximum of 2+). Can instead target all friendly units within 18\" (cast on 22+).",
+        "tipo": "potenziamento",
+        "rimane_in_gioco": false,
+        "fino_al_prossimo_turno": true
+      },
+      {
+        "numero": 6,
+        "nome": "Plague Wind",
+        "valore_lancio": "15+",
+        "descrizione": "Remains in play. Magical vortex using the small round template. Player nominates direction. Template moves artillery dice × caster's Wizard level inches. Misfire: centre on caster, scatter dice, moves caster's Wizard level inches in that direction (if Hit!, template remains). Any model touched must pass a Toughness test or suffer one automatic Wound (no armour saves). In subsequent turns: moves randomly by artillery dice. Misfire: Plague Wind dissipates. Can use large template (cast on 25+).",
+        "tipo": "vortice",
+        "rimane_in_gioco": true,
+        "fino_al_prossimo_turno": false
+      }
+    ]
+  },
+  "Lore_of_Slaanesh": {
+    "lore_attribute": {
+      "lore_attribute_nome": "Born of Damnation",
+      "lore_attribute_description": "When a Daemon casts a spell from the Lore of Slaanesh that causes one or more unsaved Wounds, choose a unit of Daemonettes or Fiends of Slaanesh within 12\" of the caster, and roll a D6 for each Wound caused. If Daemonettes: add 1 model per result of 5 or 6. If Fiends: add 1 model per result of 5 or 6. Models added one at a time to the back rank. Models that cannot be placed are lost, have no upgrades and don't award victory points.",
+      "relative_to": "Lore of Slaanesh"
+    },
+    "spells": [
+      {
+        "numero": 0,
+        "nome": "Lash of Slaanesh",
+        "valore_lancio": "6+",
+        "descrizione": "Signature Spell. Direct damage spell with a range of 24\". Extend a straight line 24\" in length within the caster's forward arc and directly from his base. Any model whose base falls under the line (determined as for a bouncing cannonball) suffers a Strength 3 hit with the Armour Piercing special rule.",
+        "tipo": "danno diretto",
+        "rimane_in_gioco": false,
+        "fino_al_prossimo_turno": false
+      },
+      {
+        "numero": 1,
+        "nome": "Acquiescence",
+        "valore_lancio": "6+",
+        "descrizione": "Hex spell with a range of 24\". The target unit has the Always Strikes Last and Random Movement (D6) special rules until the start of the caster's next Magic phase. Can extend to 48\" (cast on 9+).",
+        "tipo": "maledizione",
+        "rimane_in_gioco": false,
+        "fino_al_prossimo_turno": true
+      },
+      {
+        "numero": 2,
+        "nome": "Pavane of Slaanesh",
+        "valore_lancio": "7+",
+        "descrizione": "Direct damage spell with a range of 24\" that targets a single enemy model (even a character in a unit). If successfully cast, the target must pass a Leadership test on 3D6 or suffer a Wound with no armour saves allowed. Can extend to 48\" (cast on 10+).",
+        "tipo": "danno diretto",
+        "rimane_in_gioco": false,
+        "fino_al_prossimo_turno": false
+      },
+      {
+        "numero": 3,
+        "nome": "Hysterical Frenzy",
+        "valore_lancio": "8+",
+        "descrizione": "Remains in play. Can be cast on any unit (friend or foe) within 24\". If cast on a friendly unit: augment. If cast on an enemy unit: hex. The target gains the Frenzy special rule (not lost if defeated in close combat). If the target already has Frenzy, that Frenzy grants +2 Attacks instead of +1. Additionally, the target suffers D6 Strength 3 hits at the end of each of the caster's Magic phases.",
+        "tipo": "speciale",
+        "rimane_in_gioco": true,
+        "fino_al_prossimo_turno": false
+      },
+      {
+        "numero": 4,
+        "nome": "Slicing Shards",
+        "valore_lancio": "10+",
+        "descrizione": "Magic missile with a range of 24\" that inflicts D6 Strength 4 hits with the Armour Piercing special rule. The target must then immediately pass a Leadership test or suffer a further D6 Strength 4 hits with the Armour Piercing special rule. The target must keep testing its Leadership in this manner until a test is passed or the target is removed as a casualty.",
+        "tipo": "proiettile magico",
+        "rimane_in_gioco": false,
+        "fino_al_prossimo_turno": false
+      },
+      {
+        "numero": 5,
+        "nome": "Phantasmagoria",
+        "valore_lancio": "10+",
+        "descrizione": "Hex spell with a range of 24\". Until the start of the caster's next Magic phase, the target unit must roll an additional D6 whenever it takes a Leadership test, discarding the lowest result rolled. Can instead target all enemy units within 24\" (cast on 20+).",
+        "tipo": "maledizione",
+        "rimane_in_gioco": false,
+        "fino_al_prossimo_turno": true
+      },
+      {
+        "numero": 6,
+        "nome": "Cacophonic Choir",
+        "valore_lancio": "12+",
+        "descrizione": "Hex spell with a range of 12\". The target unit takes 2D6 hits that wound on a 4+ with no armour saves allowed. If at least one unsaved Wound is caused, the target unit gains the Always Strikes Last and Random Movement (D6) special rules until the start of the caster's next Magic phase. Can instead target all enemy units within 12\" (cast on 24+).",
+        "tipo": "maledizione",
+        "rimane_in_gioco": false,
+        "fino_al_prossimo_turno": true
+      }
+    ]
+  }
+}

@@ -1,0 +1,83 @@
+{
+  "Lore_of_High_Magic": {
+    "lore_attribute": {
+      "lore_attribute_nome": "Contemplations",
+      "lore_attribute_description": "If a spell from the Lore of High Magic is successfully cast by a Wizard from Warhammer: Lizardmen, the caster can choose to forget that spell at the end of his Magic phase. The Wizard must then immediately generate a replacement spell from any of the spell lores he can normally use. The newly generated spell will always use that spell lore's lore attribute. It is possible the Wizard might generate the same spell he just forgot.",
+      "relative_to": "Lore of High Magic"
+    },
+    "spells": [
+      {
+        "numero": -1,
+        "nome": "Drain Magic",
+        "valore_lancio": "7+",
+        "descrizione": "Signature Spell. Can be cast on any unit (friend or foe) with a range of 18\". If the target is a friendly unit: augment. If the target is an enemy unit: hex. In either case, all Remains in Play spells affecting the target unit are immediately dispelled, and the effects of all other spells on the target unit immediately come to an end. Can instead target all units (friend and foe) within 18\" (cast on 14+).",
+        "tipo": "speciale",
+        "rimane_in_gioco": false,
+        "fino_al_prossimo_turno": false
+      },
+      {
+        "numero": 0,
+        "nome": "Soul Quench",
+        "valore_lancio": "8+",
+        "descrizione": "Signature Spell. Magic missile with a range of 18\" that causes 2D6 Strength 4 hits. Can instead inflict 4D6 Strength 4 hits (cast on 16+).",
+        "tipo": "proiettile magico",
+        "rimane_in_gioco": false,
+        "fino_al_prossimo_turno": false
+      },
+      {
+        "numero": 1,
+        "nome": "Apotheosis",
+        "valore_lancio": "5+",
+        "descrizione": "Augment spell that targets a single model within 18\". The target immediately regains a single lost Wound. Can instead regain D3 lost Wounds (cast on 10+). Regardless of wounds recovered, the target also gains the Fear special rule until the start of the caster's next Magic phase.",
+        "tipo": "potenziamento",
+        "rimane_in_gioco": false,
+        "fino_al_prossimo_turno": true
+      },
+      {
+        "numero": 2,
+        "nome": "Hand of Glory",
+        "valore_lancio": "5+",
+        "descrizione": "Augment spell with a range of 18\". The target unit's Weapon Skill, Ballistic Skill, Initiative or Movement (choose which) is increased by D3 until the start of the caster's next Magic phase. Can instead increase all four characteristics by the same D3 roll (cast on 10+).",
+        "tipo": "potenziamento",
+        "rimane_in_gioco": false,
+        "fino_al_prossimo_turno": true
+      },
+      {
+        "numero": 3,
+        "nome": "Walk Between Worlds",
+        "valore_lancio": "8+",
+        "descrizione": "Augment spell that targets a single unengaged unit within 24\". The target gains the Ethereal special rule until the end of the phase and can immediately move up to 10\" as if it were the Remaining Moves sub-phase. More powerful version: target can move up to 20\" (cast on 16+).",
+        "tipo": "potenziamento",
+        "rimane_in_gioco": false,
+        "fino_al_prossimo_turno": false
+      },
+      {
+        "numero": 4,
+        "nome": "Tempest",
+        "valore_lancio": "12+",
+        "descrizione": "Direct damage spell. Place the large round template anywhere within 30\" – it then scatters D6\". All models hit suffer a Strength 3 hit (models with the Fly special rule suffer a Strength 4 hit instead). If a unit suffers any unsaved Wounds from this spell, it suffers a -1 modifier to all To Hit rolls (both shooting and close combat) until the start of the caster's next Magic phase.",
+        "tipo": "danno diretto",
+        "rimane_in_gioco": false,
+        "fino_al_prossimo_turno": true
+      },
+      {
+        "numero": 5,
+        "nome": "Arcane Unforging",
+        "valore_lancio": "13+",
+        "descrizione": "Direct damage spell with a range of 24\" that targets a single enemy model (even a character in a unit). The target suffers a single Wound on a dice roll greater than or equal to the model's unmodified armour save (models without an armour save cannot be wounded). No armour saves permitted. The owning player reveals all magic items possessed by the target; if the target has one or more magic items, one is randomly selected – destroyed on a roll of 2+.",
+        "tipo": "danno diretto",
+        "rimane_in_gioco": false,
+        "fino_al_prossimo_turno": false
+      },
+      {
+        "numero": 6,
+        "nome": "Fiery Convocation",
+        "valore_lancio": "19+",
+        "descrizione": "Remains in play. Direct damage spell with a range of 24\". Every model in the target unit takes a Strength 4 hit with the Flaming Attacks special rule. At the end of every subsequent Magic phase, every model in the target unit suffers a Strength 4 hit with the Flaming Attacks special rule.",
+        "tipo": "danno diretto",
+        "rimane_in_gioco": true,
+        "fino_al_prossimo_turno": false
+      }
+    ]
+  }
+}

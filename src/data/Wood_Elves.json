@@ -1,0 +1,164 @@
+{
+  "Lore_of_High_Magic": {
+    "lore_attribute": {
+      "lore_attribute_nome": "Ancients' Protection",
+      "lore_attribute_description": "Whenever a Wood Elf Wizard successfully casts a spell from this lore, and it is not dispelled, place a protection counter next to him once the spell has been resolved. Whenever the Wizard (or a model in the same unit as him) suffers an unsaved Wound and there are one or more protection counters next to him, remove a protection counter and treat the Wound as if it had been saved.",
+      "relative_to": "Lore of High Magic"
+    },
+    "spells": [
+      {
+        "numero": -1,
+        "nome": "Drain Magic",
+        "valore_lancio": "7+",
+        "descrizione": "Signature Spell. Can be cast on any unit (friend or foe) with a range of 18\". If the target is a friendly unit: augment. If the target is an enemy unit: hex. In either case, all Remains in Play spells affecting the target unit are immediately dispelled, and the effects of all other spells on the target unit immediately come to an end. Can instead target all units (friend and foe) within 18\" (cast on 14+).",
+        "tipo": "speciale",
+        "rimane_in_gioco": false,
+        "fino_al_prossimo_turno": false
+      },
+      {
+        "numero": 0,
+        "nome": "Soul Quench",
+        "valore_lancio": "8+",
+        "descrizione": "Signature Spell. Magic missile with a range of 18\" that causes 2D6 Strength 4 hits. Can instead inflict 4D6 Strength 4 hits (cast on 16+).",
+        "tipo": "proiettile magico",
+        "rimane_in_gioco": false,
+        "fino_al_prossimo_turno": false
+      },
+      {
+        "numero": 1,
+        "nome": "Apotheosis",
+        "valore_lancio": "5+",
+        "descrizione": "Augment spell that targets a single model within 18\". The target immediately regains a single lost Wound. Can instead regain D3 lost Wounds (cast on 10+). Regardless of wounds recovered, the target also gains the Fear special rule until the start of the caster's next Magic phase.",
+        "tipo": "potenziamento",
+        "rimane_in_gioco": false,
+        "fino_al_prossimo_turno": true
+      },
+      {
+        "numero": 2,
+        "nome": "Hand of Glory",
+        "valore_lancio": "5+",
+        "descrizione": "Augment spell with a range of 18\". The target unit's Weapon Skill, Ballistic Skill, Initiative or Movement (choose which) is increased by D3 until the start of the caster's next Magic phase. Can instead increase all four characteristics by the same D3 roll (cast on 10+).",
+        "tipo": "potenziamento",
+        "rimane_in_gioco": false,
+        "fino_al_prossimo_turno": true
+      },
+      {
+        "numero": 3,
+        "nome": "Walk Between Worlds",
+        "valore_lancio": "8+",
+        "descrizione": "Augment spell that targets a single unengaged unit within 24\". The target gains the Ethereal special rule until the end of the phase and can immediately move up to 10\" as if it were the Remaining Moves sub-phase. More powerful version: target can move up to 20\" (cast on 16+).",
+        "tipo": "potenziamento",
+        "rimane_in_gioco": false,
+        "fino_al_prossimo_turno": false
+      },
+      {
+        "numero": 4,
+        "nome": "Tempest",
+        "valore_lancio": "12+",
+        "descrizione": "Direct damage spell. Place the large round template anywhere within 30\" – it then scatters D6\". All models hit suffer a Strength 3 hit (models with the Fly special rule suffer a Strength 4 hit instead). If a unit suffers any unsaved Wounds from this spell, it suffers a -1 modifier to all To Hit rolls (both shooting and close combat) until the start of the caster's next Magic phase.",
+        "tipo": "danno diretto",
+        "rimane_in_gioco": false,
+        "fino_al_prossimo_turno": true
+      },
+      {
+        "numero": 5,
+        "nome": "Arcane Unforging",
+        "valore_lancio": "13+",
+        "descrizione": "Direct damage spell with a range of 24\" that targets a single enemy model (even a character in a unit). The target suffers a single Wound on a dice roll greater than or equal to the model's unmodified armour save (models without an armour save cannot be wounded). No armour saves permitted. The owning player reveals all magic items possessed by the target; if the target has one or more magic items, one is randomly selected – destroyed on a roll of 2+.",
+        "tipo": "danno diretto",
+        "rimane_in_gioco": false,
+        "fino_al_prossimo_turno": false
+      },
+      {
+        "numero": 6,
+        "nome": "Fiery Convocation",
+        "valore_lancio": "19+",
+        "descrizione": "Remains in play. Direct damage spell with a range of 24\". Every model in the target unit takes a Strength 4 hit with the Flaming Attacks special rule. At the end of every subsequent Magic phase, every model in the target unit suffers a Strength 4 hit with the Flaming Attacks special rule.",
+        "tipo": "danno diretto",
+        "rimane_in_gioco": true,
+        "fino_al_prossimo_turno": false
+      }
+    ]
+  },
+  "Lore_of_Dark_Magic": {
+    "lore_attribute": {
+      "lore_attribute_nome": "Wrath of the Wood",
+      "lore_attribute_description": "Whenever a Wood Elf Wizard successfully casts a spell from this lore, and the spell is not dispelled, place a vengeance counter next to each target once the spell has been resolved (do not place counters next to friendly units). Whenever a unit with vengeance counters suffers hits from a spell from the Lore of Dark Magic, remove those counters and increase the number of hits inflicted by D3 for each vengeance counter removed (roll separately for each counter).",
+      "relative_to": "Lore of Dark Magic"
+    },
+    "spells": [
+      {
+        "numero": -1,
+        "nome": "Power of Darkness",
+        "valore_lancio": "8+",
+        "descrizione": "Signature Spell. Augment spell targeting the caster's unit. All models in the target unit have a +1 bonus to their Strength characteristic until the start of the caster's next Magic phase. Then add D3 power dice to your power pool. If three dice are generated, the caster suffers a Wound with no armour saves allowed.",
+        "tipo": "potenziamento",
+        "rimane_in_gioco": false,
+        "fino_al_prossimo_turno": true
+      },
+      {
+        "numero": 0,
+        "nome": "Doombolt",
+        "valore_lancio": "12+",
+        "descrizione": "Signature Spell. Magic missile with a range of 18\" that causes 2D6 Strength 5 hits. Can instead inflict 4D6 Strength 5 hits (cast on 24+).",
+        "tipo": "proiettile magico",
+        "rimane_in_gioco": false,
+        "fino_al_prossimo_turno": false
+      },
+      {
+        "numero": 1,
+        "nome": "Chillwind",
+        "valore_lancio": "5+",
+        "descrizione": "Magic missile with a range of 24\" that causes 2D6 Strength 2 hits. If the target suffers any unsaved Wounds, all models in the unit suffer a -1 penalty to their Ballistic Skill characteristic until the start of the caster's next Magic phase.",
+        "tipo": "proiettile magico",
+        "rimane_in_gioco": false,
+        "fino_al_prossimo_turno": true
+      },
+      {
+        "numero": 2,
+        "nome": "Word of Pain",
+        "valore_lancio": "9+",
+        "descrizione": "Hex spell with a range of 24\". All models in the target unit suffer -D3 to both their Weapon Skill and Ballistic Skill until the start of the caster's next Magic phase (roll once for both). Can instead also inflict the -D3 penalty to Strength and Initiative (to a minimum of 1) (cast on 12+).",
+        "tipo": "maledizione",
+        "rimane_in_gioco": false,
+        "fino_al_prossimo_turno": true
+      },
+      {
+        "numero": 3,
+        "nome": "Bladewind",
+        "valore_lancio": "9+",
+        "descrizione": "Direct damage spell with a range of 24\". Every model in the target unit must pass a Weapon Skill test or suffer a Strength 4 hit with the Armour Piercing special rule.",
+        "tipo": "danno diretto",
+        "rimane_in_gioco": false,
+        "fino_al_prossimo_turno": false
+      },
+      {
+        "numero": 4,
+        "nome": "Shroud of Despair",
+        "valore_lancio": "10+",
+        "descrizione": "Hex spell targeting all enemy units within 12\". Until the start of the caster's next Magic phase, the targets cannot benefit from the Hold Your Ground! or Inspiring Presence rules. Additionally, whenever any target unit fails a Leadership test of any kind, all target units (including the one that failed) suffer -1 to their Leadership (this effect is cumulative with itself).",
+        "tipo": "maledizione",
+        "rimane_in_gioco": false,
+        "fino_al_prossimo_turno": true
+      },
+      {
+        "numero": 5,
+        "nome": "Soul Stealer",
+        "valore_lancio": "11+",
+        "descrizione": "Direct damage spell. Place the small round template anywhere within 18\" of the Wizard – it then scatters D6\". All models hit suffer a Strength 2 hit with no armour saves allowed. Roll a D6 for each unsaved Wound inflicted; on a 4+ the caster immediately gains a single Wound (to a maximum of 10). Can extend the range to 36\" (cast on 14+).",
+        "tipo": "danno diretto",
+        "rimane_in_gioco": false,
+        "fino_al_prossimo_turno": false
+      },
+      {
+        "numero": 6,
+        "nome": "Arnzipal's Black Horror",
+        "valore_lancio": "15+",
+        "descrizione": "Remains in play. Magical vortex using the small round template. Player nominates direction. Template moves artillery dice × caster's Wizard level inches. Any model touched must pass a Strength test or be slain outright with no armour saves allowed (a model may take a single ward save if it has one). Misfire: centre on caster, scatter dice + D6, moves D6 inches in scatter direction. In subsequent turns: moves randomly by artillery dice. Misfire in subsequent turns: collapses and is removed. Can use large round template (cast on 25+).",
+        "tipo": "vortice",
+        "rimane_in_gioco": true,
+        "fino_al_prossimo_turno": false
+      }
+    ]
+  }
+}

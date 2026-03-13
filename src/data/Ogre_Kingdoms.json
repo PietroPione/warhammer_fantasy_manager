@@ -1,0 +1,74 @@
+{
+  "Lore_of_the_Great_Maw": {
+    "lore_attribute": {
+      "lore_attribute_nome": "Bloodgruel",
+      "lore_attribute_description": "Roll a D6 immediately after resolving the effects of a successfully cast spell from the Lore of the Great Maw. On a roll of 2-6, the Wizard recovers one lost Wound (up to his starting number of Wounds) and adds +1 to the total rolled on the dice the next time he attempts to cast or dispel a spell. On a roll of 1, the Wizard suffers a Strength 6 hit.",
+      "relative_to": "Lore of the Great Maw"
+    },
+    "spells": [
+      {
+        "numero": 0,
+        "nome": "Spinemarrow",
+        "valore_lancio": "6+",
+        "descrizione": "Signature Spell. Augment spell with a range of 12\". The target has the Stubborn special rule until the start of the caster's next Magic phase. Can extend the range to 24\" (cast on 9+).",
+        "tipo": "potenziamento",
+        "rimane_in_gioco": false,
+        "fino_al_prossimo_turno": true
+      },
+      {
+        "numero": 1,
+        "nome": "Bonecrusher",
+        "valore_lancio": "8+",
+        "descrizione": "Magic missile with a range of 18\" that causes 2D6 Strength 2 hits with no armour saves allowed. Can extend the range to 36\" (cast on 11+).",
+        "tipo": "proiettile magico",
+        "rimane_in_gioco": false,
+        "fino_al_prossimo_turno": false
+      },
+      {
+        "numero": 2,
+        "nome": "Bullgorger",
+        "valore_lancio": "7+",
+        "descrizione": "Augment spell with a range of 12\". The target has +1 Strength until the start of the caster's next Magic phase. Can instead target all friendly units within 12\" (cast on 14+).",
+        "tipo": "potenziamento",
+        "rimane_in_gioco": false,
+        "fino_al_prossimo_turno": true
+      },
+      {
+        "numero": 3,
+        "nome": "Toothcracker",
+        "valore_lancio": "8+",
+        "descrizione": "Augment spell with a range of 12\". The target has +1 Toughness until the start of the caster's next Magic phase. Can instead target all friendly units within 12\" (cast on 16+).",
+        "tipo": "potenziamento",
+        "rimane_in_gioco": false,
+        "fino_al_prossimo_turno": true
+      },
+      {
+        "numero": 4,
+        "nome": "Braingobbler",
+        "valore_lancio": "9+",
+        "descrizione": "Hex spell with a range of 18\". The target must take a Panic test. Units that are Immune to Psychology cannot be targeted. Can extend the range to 36\" (cast on 12+).",
+        "tipo": "maledizione",
+        "rimane_in_gioco": false,
+        "fino_al_prossimo_turno": false
+      },
+      {
+        "numero": 5,
+        "nome": "Trollguts",
+        "valore_lancio": "12+",
+        "descrizione": "Augment spell with a range of 12\". The target has the Regeneration special rule until the start of the caster's next Magic phase. Can instead target all friendly units within 12\" (cast on 20+).",
+        "tipo": "potenziamento",
+        "rimane_in_gioco": false,
+        "fino_al_prossimo_turno": true
+      },
+      {
+        "numero": 6,
+        "nome": "The Maw",
+        "valore_lancio": "15+",
+        "descrizione": "Direct damage spell. Place the small round template anywhere within 18\" of the caster. Roll the artillery dice and scatter dice; unless a Hit! is rolled, move the template that distance in the scatter direction. Misfire: opposing player repositions anywhere, then roll again (re-roll further misfires). All models under the template must take an Initiative test. Pass: suffer a Strength 3 hit. Fail: suffer a Strength 7 hit with Multiple Wounds (D6). Can use the large template (cast on 21+).",
+        "tipo": "danno diretto",
+        "rimane_in_gioco": false,
+        "fino_al_prossimo_turno": false
+      }
+    ]
+  }
+}
