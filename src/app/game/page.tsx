@@ -153,8 +153,17 @@ export default function GameDashboard() {
 
   const dispelSpell = (playerId: string, wizardId: string, spellId: string) => {
     if (window.confirm('Conferma dispersione magia?')) {
+      const dispelDiceRaw = window.prompt('Dadi dispersione usati?', '0');
+      if (dispelDiceRaw === null) return;
+      const dispelDiceUsed = Math.max(0, parseInt(dispelDiceRaw, 10) || 0);
+
       setSession(prev => {
         if (!prev) return null;
+        const activePhasePlayerId =
+          prev.players.find(
+            (p) => p.lastMagicPhaseTurn === prev.turn && p.completedMagicPhaseTurn !== prev.turn
+          )?.id || null;
+
         return {
           ...prev,
           players: prev.players.map(p => {
@@ -172,6 +181,18 @@ export default function GameDashboard() {
                 })
               };
             }
+
+            if (p.id === activePhasePlayerId && p.currentMagicPhase?.turn === prev.turn) {
+              return {
+                ...p,
+                currentMagicPhase: {
+                  turn: p.currentMagicPhase.turn,
+                  powerDice: p.currentMagicPhase.powerDice,
+                  dispelDice: Math.max(0, p.currentMagicPhase.dispelDice - dispelDiceUsed),
+                }
+              };
+            }
+
             return p;
           })
         };
@@ -219,6 +240,10 @@ export default function GameDashboard() {
 
       const casterIndex = prev.players.findIndex(p => p.id === castPanel.playerId);
       if (casterIndex === -1) return prev;
+      const activePhasePlayerId =
+        prev.players.find(
+          (p) => p.lastMagicPhaseTurn === prev.turn && p.completedMagicPhaseTurn !== prev.turn
+        )?.id || prev.players[casterIndex]?.id;
       const defenderIndex = prev.players.findIndex(p => p.id !== castPanel.playerId);
       const defender = defenderIndex >= 0 ? prev.players[defenderIndex] : null;
 
@@ -234,10 +259,12 @@ export default function GameDashboard() {
         ...prev,
         players: prev.players.map((p, playerIndex) => {
           if (playerIndex === casterIndex) {
-            const nextPhase = p.currentMagicPhase?.turn === prev.turn
+            const shouldReducePools = p.id === activePhasePlayerId && p.currentMagicPhase?.turn === prev.turn;
+            const nextPhase = shouldReducePools && p.currentMagicPhase
               ? {
-                  ...p.currentMagicPhase,
+                  turn: p.currentMagicPhase.turn,
                   powerDice: Math.max(0, p.currentMagicPhase.powerDice - powerDiceUsed),
+                  dispelDice: Math.max(0, p.currentMagicPhase.dispelDice - dispelDiceUsed),
                 }
               : p.currentMagicPhase;
 
@@ -269,21 +296,13 @@ export default function GameDashboard() {
           }
 
           if (playerIndex === defenderIndex) {
-            const nextPhase = p.currentMagicPhase?.turn === prev.turn
-              ? {
-                  ...p.currentMagicPhase,
-                  dispelDice: Math.max(0, p.currentMagicPhase.dispelDice - dispelDiceUsed),
-                }
-              : p.currentMagicPhase;
-
             if (!canUseDispelScroll) {
-              return { ...p, currentMagicPhase: nextPhase };
+              return p;
             }
 
             let consumed = false;
             return {
               ...p,
-              currentMagicPhase: nextPhase,
               wizards: p.wizards.map(w => {
                 if (!consumed && w.hasDispelScroll && !w.isDispelScrollUsed) {
                   consumed = true;

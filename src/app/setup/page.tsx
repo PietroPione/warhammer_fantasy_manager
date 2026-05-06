@@ -85,6 +85,13 @@ export default function SetupPage() {
     }));
   };
 
+  const removeWizard = (playerSetter: React.Dispatch<React.SetStateAction<Partial<Player>>>, wizardId: string) => {
+    playerSetter(prev => ({
+      ...prev,
+      wizards: prev.wizards?.filter((w) => w.id !== wizardId) || []
+    }));
+  };
+
   const setWizardLevel = (playerSetter: React.Dispatch<React.SetStateAction<Partial<Player>>>, wizard: Wizard, level: Wizard['level']) => {
     const isSapiente = Boolean(wizard.isSapiente);
     const available = getAvailableSpellsForWizard(wizard);
@@ -251,6 +258,14 @@ export default function SetupPage() {
                     >
                       {[1, 2, 3, 4, 5].map(level => <option key={level} value={level}>Lvl {level}</option>)}
                     </select>
+                  </div>
+                  <div className="flex justify-end">
+                    <button
+                      onClick={() => removeWizard(playerSetter, wizard.id)}
+                      className="text-[10px] font-bold uppercase border border-black px-2 py-1 bg-white hover:bg-black hover:text-white transition-colors"
+                    >
+                      Rimuovi
+                    </button>
                   </div>
                   <div className="flex items-center gap-4 flex-wrap">
                     <label className="flex items-center gap-2">

@@ -1,0 +1,11 @@
+version: 2
+updates:
+  - package-ecosystem: "npm" # Cambia in "pip", "gomod", ecc. in base al tuo progetto
+    directory: "/"
+    schedule:
+      interval: "monthly" # Una volta al mese è più sicuro se non hai test automatici
+    open-pull-requests-limit: 5
+    groups:
+      dependencies:
+        patterns:
+          - "*"
